@@ -1,1 +1,1 @@
-1. Game Konzept
+1. [Game Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)
