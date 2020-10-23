@@ -20,7 +20,7 @@ UI Frameworks
 * Spring (Java)
 * laravel (php)
 * nodejs (js)
-* django (python)
+* django (python) -Wahl
 * express (js)
 
 Anforderungen:
