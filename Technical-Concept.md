@@ -24,7 +24,8 @@ UI Frameworks
 * express (js)
 
 Anforderungen:
-Authentifizerung (sessiontoken), Kommunikation zwischen den clients, Spielstand speichern
+Authentifizerung (sessiontoken), Kommunikation zwischen den clients, Spielstand speichern,
+Spiellogik.
 
 
 *Architektur*
