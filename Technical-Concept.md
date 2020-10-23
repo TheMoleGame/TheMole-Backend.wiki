@@ -2,12 +2,20 @@
 
 *Frontend*
 Framework Optionen
-* Favorit- Vue.js ( Nuxt.js) Server side scripting gibt es.
+
+Meta frameworks:
+
+* Ionic
+* Nuxt.js
+
+* Favorit- Vue.js
 * React
 * Tailwind als CSS framework
 * Angular / Angularjs
-* Ionic
-
+* 
 
 *Backend*
 
+* laravel
+* nodejs
+* 
