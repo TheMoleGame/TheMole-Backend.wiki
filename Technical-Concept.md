@@ -4,18 +4,19 @@
 Framework Optionen
 
 Meta frameworks:
-* Ionic
-* Nuxt.js
+* Ionic (js)
+* Nuxt.js (js)
 
 Frontend frameworks
-* Favorit- Vue.js
-* React
+* Favorit- Vue.js (js)
+* React (js)
 * Tailwind als CSS framework
-* Angular / Angularjs
+* Angular / Angularjs (js)
  
 
 *Backend*
 
-* laravel
-* nodejs
-* django
+* laravel (php)
+* nodejs (js)
+* django (python)
+* express (js)
