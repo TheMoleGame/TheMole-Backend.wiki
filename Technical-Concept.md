@@ -22,4 +22,8 @@ Frontend frameworks
 * django (python)
 * express (js)
 
-Design Entscheidung das wir ein Computer haben an dem wir das spielfeld anzeigen und welcher unser Server ist.
+*Architektur*
+
+Client / Server
+
+Ein Server zeigt Informationen über das Spiel an und stellt einen Raum (Raumcode) für die Clients zur Verfügung, die über diesen dem Spiel betreten können.
