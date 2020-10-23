@@ -23,6 +23,10 @@ UI Frameworks
 * django (python)
 * express (js)
 
+Anforderungen:
+Authentifizerung (sessiontoken), Kommunikation zwischen den clients, Spielstand speichern
+
+
 *Architektur*
 
 Client / Server
