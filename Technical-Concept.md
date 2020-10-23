@@ -11,9 +11,10 @@ Meta frameworks:
 Frontend frameworks
 * Favorit- Vue.js (js)
 * React (js)
-* Tailwind als CSS framework
 * Angular / Angularjs (js)
  
+UI Frameworks
+* Tailwind als CSS framework
 
 *Backend*
 * Spring (Java)
