@@ -7,6 +7,8 @@ Kevin:
 Johannes notes:
 - Eventuell kann man noch einem Spieler Fähigkeiten geben um Fallen oder ähnliches zu sehen. Also einen guten Gegenspieler zum mole.
 - Wenn das Team das Mini spiel Lautstärke verliert nimmt der Verfolger aufjeden Fall die richtige Abbiegung zum team.
+- Wenn man würfelt um vorwärts zu kommen: Man könnte den zu Würfelnden und genauso einen anderen der das Würfelergebnis einträgt über die App bestimmen. Dabei könnte der Mole sich selbst ein paar mal als Eintragenden bestimmen.
+
 
 Bruno notes:
 - Mehrere Wege, die zum Ziel führen. Bestimmte Personen (vlt Späher) haben genauere Informationen über Wege (zB wo sich manche Fallen vom Mole befinden).
