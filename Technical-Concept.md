@@ -30,3 +30,18 @@ Ein Server zeigt Informationen über das Spiel an und stellt einen Raum (Raumcod
 
 Echtzeitkommunikation (WebRTC?)
 
+*Relevante HTML5/PWA Features*
+
+- Local Notifications
+- Home Screen Installation
+- Recording Media
+- Real-Time Communication
+- Vibration
+- Device Position
+- Device Motion
+- Screen Orientation
+
+
+
+
+
