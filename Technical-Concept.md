@@ -49,6 +49,9 @@ Echtzeitkommunikation (WebRTC?)
 - Device Motion
 - Screen Orientation
 
+*Hosting*
+Frontend: Heroku
+
 
 
 
