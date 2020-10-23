@@ -27,3 +27,6 @@ Frontend frameworks
 Client / Server
 
 Ein Server zeigt Informationen über das Spiel an und stellt einen Raum (Raumcode) für die Clients zur Verfügung, die über diesen dem Spiel betreten können.
+
+Echtzeitkommunikation (WebRTC?)
+
