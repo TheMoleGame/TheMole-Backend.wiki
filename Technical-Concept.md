@@ -1,4 +1,5 @@
 **Technisches Konzept**
+Wichtigste Anforderung ist eigentlich PWA Kompatibilität.
 
 *Frontend*
 Framework Optionen
