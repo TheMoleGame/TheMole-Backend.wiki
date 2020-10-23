@@ -21,3 +21,5 @@ Frontend frameworks
 * nodejs (js)
 * django (python)
 * express (js)
+
+Design Entscheidung das wir ein Computer haben an dem wir das spielfeld anzeigen und welcher unser Server ist.
