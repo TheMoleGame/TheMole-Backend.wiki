@@ -16,3 +16,6 @@ Bruno notes:
   - Was sieht man auf dem Handy?
   - Was sieht man auf dem Screen (haben wir einen?)?
   - Was passiert auf dem Spielbrett
+
+Lena Notes:
+Im Miro board unter Brainstorm Minigames gibt es viele Mechaniken und Minispiele könnt ihr euch auch anschauen.
