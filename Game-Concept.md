@@ -17,5 +17,5 @@ Bruno notes:
   - Was sieht man auf dem Screen (haben wir einen?)?
   - Was passiert auf dem Spielbrett
 
-Lena Notes:
-Im Miro board unter Brainstorm Minigames gibt es viele Mechaniken und Minispiele könnt ihr euch auch anschauen.
+Lena & Johannes Notes: 
+Wir haben mal die[ Mini spiele ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/issues/5)ausgearbeitet. Im Miro board unter Brainstorm Minigames sind alle Spiele und auch einige Spielmechaniken könnt ihr euch auch anschauen.
