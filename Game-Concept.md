@@ -18,4 +18,4 @@ Bruno notes:
   - Was passiert auf dem Spielbrett
 
 Lena & Johannes Notes:  
-Wir haben mal die[ Mini spiele ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/issues/5)ausgearbeitet. Zusätzlich sind im Miro board unter Brainstorm Minigames sind alle Spiele und auch einige Spielmechaniken könnt ihr euch auch anschauen.
+Wir haben mal die[ Mini spiele ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/issues/5)ausgearbeitet. Zusätzlich sind im Miro board unter "Brainstorm Minigames" alle Spiele und auch einige Spielmechaniken könnt ihr euch auch anschauen.
