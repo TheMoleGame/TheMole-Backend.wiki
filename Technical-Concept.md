@@ -1,2 +1,6 @@
-****Technisches Konzept****
+**Technisches Konzept**
+
+*Frontend*
+
+*Backend*
 
