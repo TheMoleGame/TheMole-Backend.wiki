@@ -30,7 +30,9 @@ Anforderungen:
 * Spiellogik
 
 
-*Architektur*
+*Architektur Übersicht*
+
+![image](uploads/b8bc2118a17cd35c1c7a47ad71344c55/image.png)
 
 Client / Server
 
