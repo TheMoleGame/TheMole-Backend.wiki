@@ -1,1 +1,2 @@
-...
+- jedes muss die Anzahl der zu gehenden Schritte bestätigen
+- 
