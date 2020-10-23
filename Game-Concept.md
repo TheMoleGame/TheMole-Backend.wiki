@@ -12,3 +12,7 @@ Johannes notes:
 
 Bruno notes:
 - Mehrere Wege, die zum Ziel führen. Bestimmte Personen (vlt Späher) haben genauere Informationen über Wege (zB wo sich manche Fallen vom Mole befinden).
+- Vielleicht noch zu klären:
+  - Was sieht man auf dem Handy?
+  - Was sieht man auf dem Screen (haben wir einen?)?
+  - Was passiert auf dem Spielbrett
