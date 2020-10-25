@@ -1,14 +1,24 @@
 **Anleitung**
+
+
 Spieler haben eine Menge an Hinweisen (Waffe: scharf, Tatort: Wasser, …)
 Spieler spielen im Uhrzeigersinn, pro Runde ist ein Spieler “dran”
+
+
 Entscheidung pro Runde: LAUFEN oder AKTION
+
+
 LAUFEN:
 Würfelaugen aller Spieler + Bonus-Augen für das Spiel/Zufallsevent durch  Wert X = 1,2 oder 3 Schritte
+
+
 AKTION:
 - Verfolger beschleunigen (Mole)
 - Hinweis teilen
 - Falsche Hinweise teilen (Mole)
 -Mole Aktion vereiteln (Spieler)
+
+
 HINWEISE TEILEN:
 - Spieler A hat Hinweis “Waffe: Scharf”
 - A teilt Hinweis mit B (B hat “Waffe: Rot”)
@@ -30,7 +40,7 @@ ENDE:
 - Alle (außer Mole) stimmen ab, welche Gegenstände als Beweise zugelassen werden sollen
 
 
-Notizen:
+**Notizen**:
 
 Kevin:
 - Jeder muss die Anzahl der zu gehenden Schritte bestätigen
