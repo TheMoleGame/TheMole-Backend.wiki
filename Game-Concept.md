@@ -63,3 +63,43 @@ Bruno notes:
 
 Lena & Johannes Notes:  
 Wir haben mal die[ Mini spiele ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/issues/5)ausgearbeitet. Zusätzlich sind im Miro board unter "Brainstorm Minigames" alle Spiele und auch einige Spielmechaniken könnt ihr euch auch anschauen.
+
+## Minispiele
+
+- Brainstorm siehe Miro.
+- Deepdives zu den Ideen, die mit Lupe markiert sind
+
+**Silent game**
+- Ursprung: Ereigniskarte oder Zufallsevent? Oder immer wenn der Verfolger <= 10 Schritte weg ist?
+- läuft nur auf 1 Gerät -> Handy oder Laptop mit Spielübersicht?
+- Zeit müsste noch festgelegt werden (Züge oder absolute Zeit?)
+- dabei soll auf jeden Fall weitergespielt werden / schon eine neue Aufgabe erledigt werden müssen
+- was ist die Belohnung wenn man gewinnt (hilfreicher Gegenstand?) oder was passiert, wenn man verliert? (ggf. Abstufung gemessen daran, wie lange man es geschafft hat)
+
+**Trust game**
+- 2 Spieler werden zufällig ausgewählt, und der Gruppe genannt. Sie müssen nun eine "would you rather" Frage selbst beantworten
+- Diskussionsrunde im Team, dann müssen beide tippen, was der andere denkt
+- Auswertung: keiner hatte Recht, einer hatte Recht, beide hatten Recht
+- gute Möglichkeit für den Mole, zu manipulieren
+
+**Ally game**
+- jeder schreibt eine WhatsApp / Telegram Nachricht (egal an wen, aber nicht an Mitspieler), das Ziel ist es, so bald wie möglich eine Antwort zu bekommen
+- Option A: random Antwort provozieren und ein kurzer Timer läuft runter, bei Antwort können die Spieler das eingeben
+- Option B: Quizfrage, und eine richtige Antwort gilt über den Rest des Spielverlaufs und gibt Extrazüge oder -felder (Belohnung könnten auch Hinweise sein)
+- man könnte drei verschieden Zeitpunkte für die Belohnung auswählen:
+1. Direkt nach dem Spiel also ca 20sekunden, ein Schritt für eine Antwort. 
+2. Wenn man auf ein Quiz Feld kommt und wer bis dahin eine Antwort erhalten hat. 
+3. Die Belohnung gibt es erst am Ende des Spiels und es sind Hinweise auf den Mole, je nachdem wie viele korrekte Antworten. 
+
+**Police game**
+- da der Nutzen potentiell hoch ist, sollten auch die Kosten hoch sein (man hat nicht auf jedem Feld Empfang und es kostet extra Zeit)
+- Gyroskop Game würde passen (irgendwo oben auf 1 Bein balancieren und Gerät ruhig halten und in bestimmte Himmelsrichtung ausrichten)
+- alternativ: Orientierung schwankt und man muss sich immer neu ausrichten
+- wie ruft man die Polizei? Einer oder alle? Wird abgestimmt? Der Mole sollte eine Chance haben, zu manipulieren.
+- was passiert, wenn sie kommt? Wird der Verfolger beeinträchtigt oder sogar der Mole verhaftet?
+
+**Blackmail durch den Mole**
+- der Mole hat 1x die Möglichkeit, zu erpressen (wenn es viele Silent Games gibt, dann mehrmals)
+- er kann dann jemanden wählen, den er erpressen will, und der das Silent Game stören muss
+- der Erpresste kommt der Erpressung nach und das Silent Game wird gestört: sonst passiert nichts
+- der Erpresste kommt der Erpressung nicht nach und das Silent Game wird nicht gestört: minus super viele Schritte
