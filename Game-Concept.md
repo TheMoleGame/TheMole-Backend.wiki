@@ -64,6 +64,32 @@ Bruno notes:
 Lena & Johannes Notes:  
 Wir haben mal die[ Mini spiele ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/issues/5)ausgearbeitet. Zusätzlich sind im Miro board unter "Brainstorm Minigames" alle Spiele und auch einige Spielmechaniken könnt ihr euch auch anschauen.
 
+## Hinweiß System
+
+Es gibt 5 Kathegorien (Waffe, Ort, Person, Tatzeit, Zeuge)
+Ziel ist es am Ende des Spiels mindestens 3  Kategorien gelöst zu haben, dass heißt den Gegenstand der Kategorie herausbekommen zu haben.
+
+( z.b. Waffe: rotes Messer)
+
+Jede/r Spieler/in (auch der Mole) startet mit 1 Hinweiß (z.b. "Person: mit Hut" oder "Waffe: rot")
+Durch Teilen von Hinweisen und Finden von Hinweisen bekommt jede/r Spieler/in mehr und mehr Informationen heraus.
+
+Hat ein/e Spieler/in alle Infomrationen einer Kategorie (z.b Ort: warm und Ort: drinnen)
+bekommt er an bestimmten Stellen im Spiel die Möglichkeit diese Kategorie zu überprüfen.
+(Dies ist eine Aktion die dem/der Spieler/in dann zusätzlich zu "Hinweiß teilen" angezeigt wird.)
+
+Damit verifiziert der/die Spieler/in den Gegenstand der Kategorie
+(z.b Ort: warm und Ort: drinnen -> "Die Wohung")
+Damit wurde dann 1 von 3 Kategorien gelöst.
+
+**SONDERFALL**:
+
+Löst der Mole eine Kategorie wird diese gänzlich aus dem Spiel genommen. Jetzt haben die übrigen Spieler/inen nur noch 4 Kategorien übrig von dennen diese bis zum Ende 3 lösen müssen.
+
+Dass heißt löst der Mole schnell zu viele
+Kategorien wird es den Spielern zusehens schwerer das Spiel zu gewinnen. 
+Passt also auf mit wem Ihr Eure Hinweise ( z.b. Waffe:scharf,  Tatzeit: Sonntag) teilt!
+
 ## Minispiele
 
 - Brainstorm siehe Miro.
