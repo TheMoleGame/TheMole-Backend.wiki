@@ -6,7 +6,7 @@
 3. Öffne http://127.0.0.1:8000/ in deinem Browser
 
 **SERVERVERBINDUNG HERSTELLEN**
-*(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" einbinden)*
+*(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)*
 `var socket = io.connect('http://127.0.0.1:8000');`
 
 **LISTENER**
