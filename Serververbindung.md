@@ -1,3 +1,5 @@
+*Setup: `pip install python-socketio`*
+
 **SERVER STARTEN**
 1. `cd "\path\to\first\mole_backend\folder"`
 2. `python manage.py runserver`
