@@ -7,12 +7,23 @@
 
 **SERVERVERBINDUNG HERSTELLEN**<br/>
 *(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)*<br/>
-`var socket = io.connect('http://127.0.0.1:8000');`
+```js
+let socket = io.connect('http://localhost:8000');`
+```
 
-**LISTENER**<br/>
-Mit `socket.on('listener', function)` kann ein Event vom Server ausgelöst werden. Die Variable z.B. `listener` ist vom Server vorgegeben.<br/>
-Beispiel: `socket.on('mole_init_response', data => console.log('init response: ', data));`
+**Subscribing Events**<br/>
+```js
+socket.on('move', data => console.log('got move event: ', data))
+```
 
-**SERVERAUFRUF**<br/>
-Mit `socket.emit('function', message);` kann ein Serveraufruf ausgeführt werden.<br/>
-Beispiel: `socket.emit('mole_init', JSON.stringify("heyhey"));`
+**Emitting Events**<br/>
+```js
+# create game. This will also log the game token
+socket.emit('create_game', '', data => console.log(data))
+
+# join game. Token is logged by the create game call. Multiple clients can connect to the same game
+socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
+
+# you diced a five. This will trigger a "move" event on every client
+socket.emit('player_choice', {'type': 'dice', 'value': '5'})
+```
