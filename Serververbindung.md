@@ -8,7 +8,7 @@
 **SERVERVERBINDUNG HERSTELLEN**<br/>
 *(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)*<br/>
 ```js
-let socket = io.connect('http://localhost:8000');`
+let socket = io.connect('https://ab-backend.herokuapp.com:443')
 ```
 
 **Subscribing Events**<br/>
