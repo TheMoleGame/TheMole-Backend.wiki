@@ -14,6 +14,8 @@ let socket = io.connect('https://ab-backend.herokuapp.com:443')
 **Subscribing Events**<br/>
 ```js
 socket.on('move', data => console.log('got move event: ', data))
+
+socket.on('your_turn', data => console.log('now its my turn'))
 ```
 
 **Emitting Events**<br/>
