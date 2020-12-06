@@ -13,19 +13,47 @@ let socket = io.connect('https://ab-backend.herokuapp.com:443')
 
 **Subscribing Events**<br/>
 ```js
-socket.on('move', data => console.log('got move event: ', data))
+// init data should be something like: {'id': 0, 'is_mole': false, map: ...}
+socket.on('init', data => console.log(data))
 
-socket.on('your_turn', data => console.log('now its my turn'))
+// data is the new field index
+socket.on('move', data => console.log('new field index: ', data))
+
+// data: {'id': <id>}, where <id> is the player id of the player that has to dice, ...
+socket.on('players_turn', data => console.log('Its a new players turn. id: ', data['id']))
+
+// data: {'player_id': <player_id>} player id that has to move
+socket.on('occasion', data => console.log('player that has to choose occasions:', data['player_id']));
+
+// The following events are not fully implemented:
+socket.on('chaser_move', data => ...);
+socket.on('minigame', data => console.log('we now should start a minigame'));
 ```
 
 **Emitting Events**<br/>
 ```js
-# create game. This will also log the game token
+// create game. This will also log the game token
 socket.emit('create_game', '', data => console.log(data))
 
-# join game. Token is logged by the create game call. Multiple clients can connect to the same game
+// join game. Token is logged by the create game call. Multiple clients can connect to the same game
 socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
 
-# you diced a five. This will trigger a "move" event on every client
+// you diced a five. This will trigger a "move" event on every client
 socket.emit('player_choice', {'type': 'dice', 'value': '5'})
+
+// You choosed the move_backwards 5 fields event
+socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
+
+/* Valid types are:
+ * - 'found_evidence'
+ * - 'move_forwards'
+ * - 'simplify_dicing'
+ * - 'skip_player'
+ * - 'move_backwards'
+ * - 'hinder_dicing'
+ * 
+ * In case of move_forwards/move_backwards there should also be a "value" field containing the number of fields.
+ * "value" should always be positive.
+ * In case of skip player there should also be a "name" field, containing the name of the player. TODO: change to id
+ */
 ```
