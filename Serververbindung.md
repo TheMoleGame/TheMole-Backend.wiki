@@ -22,7 +22,17 @@ socket.on('move', data => console.log('new field index: ', data))
 // data: {'id': <id>}, where <id> is the player id of the player that has to dice, ...
 socket.on('players_turn', data => console.log('Its a new players turn. id: ', data['id']))
 
-// data: {'player_id': <player_id>} player id that has to move
+/*
+  data: {
+      'player_id': <player_id>,
+      'choices': [
+          {'type': <occasion_type>},
+          {'type': 'move_forwards', 'value': 3}
+      ]
+  }
+  where player id is the player that has to move and 'choices' is a list
+  of options the player has to choose from.
+*/
 socket.on('occasion', data => console.log('player that has to choose occasions:', data['player_id']));
 
 // The following events are not fully implemented:
