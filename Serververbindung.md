@@ -13,6 +13,16 @@ let socket = io.connect('https://ab-backend.herokuapp.com:443')
 
 **Subscribing Events**<br/>
 ```js
+/*
+ * get player information during lobby. Data is an array of player infos. A player info contains the keys
+ * 'player_id' and 'name'.
+ * data = [
+ *     {'player_id': 0, 'name': 'Lena'},
+ *     {'player_id': 1, 'name': 'Johannes'}
+ * ]
+ */
+socket.on('player_info', data => console.log(data))
+
 // init data should be something like: {'id': 0, 'is_mole': false, map: ...}
 socket.on('init', data => console.log(data))
 
