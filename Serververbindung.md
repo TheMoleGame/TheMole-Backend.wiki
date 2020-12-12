@@ -21,7 +21,7 @@ let socket = io.connect('https://ab-backend.herokuapp.com:443')
  *     {'player_id': 1, 'name': 'Johannes'}
  * ]
  */
-socket.on('player_info', data => console.log(data))
+socket.on('player_infos', data => console.log(data))
 
 // init data should be something like: {'id': 0, 'is_mole': false, map: ...}
 socket.on('init', data => console.log(data))
