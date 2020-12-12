@@ -29,8 +29,8 @@ socket.on('player_infos', data => console.log(data))
  *     'is_mole': false,
  *     'map': ...,
  *     'players': [
- *         {'name': 'Shari', 'player_id': 0}
- *         {'name': 'Kevin', 'player_id': 1}
+ *         {'player_id': 0, 'name': 'Shari'}
+ *         {'player_id': 1, 'name': 'Kevin'}
  *     ]
  * }
  */
