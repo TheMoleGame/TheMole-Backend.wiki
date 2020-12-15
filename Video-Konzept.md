@@ -7,19 +7,17 @@
 <p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]</p>
 
 
-<p>Sprecher: Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
+<p><br><strong>Sprecher: </strong> Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
 
 
-<p><strong>Visuell:</strong> Wechsel Handy Screen- tap auf das Identität Logo. </p>
+<p><strong>Visuell:</strong> Wechsel Handy Screen- tap auf das Identität Logo.  
+Sprecher: Schaue ob du der Mole/Verräter geworden bist, bequem an deinem Handy.  </p>
 
-<p>Sprecher: Schaue ob du der Mole/Verräter geworden bist, bequem an deinem Handy.  </p>
-
-<p><strong>Visuell:</strong> Handy Screen- Würfel screen</p>
-
-<p>Würfel um vorwärts zu kommen und hoffe das du die Herausforderung schaffst um die Abkürzung zu erwischen.</p>
+<p><strong>Visuell:</strong> Handy Screen- Würfel screen  
+<strong>Sprecher: </strong>Würfel um vorwärts zu kommen und hoffe das du die Herausforderung schaffst um die Abkürzung zu erwischen.</p>
 
 
-<p>Sprecher: Deine gefundenen Indizien siehst nur du überlege dir gut mit wem du sie teilst.</p>
+<p><br><strong>Sprecher: </strong> Deine gefundenen Indizien siehst nur du überlege dir gut mit wem du sie teilst.</p>
 
 <p>-- Technischer Aspekt</p>
 
