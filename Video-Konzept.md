@@ -59,9 +59,8 @@
 <!-- /wp:group -->
 
 
-Dialog altes Konzept:
 <!-- wp:heading -->
-<h2>Video</h2>
+<h2>Dialog altes Video Konzept:</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
