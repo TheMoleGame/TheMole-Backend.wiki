@@ -1,4 +1,4 @@
-<h3>Wohl eher ein Appvideo</h3>
+<h3>Appvideo</h3>
 
 <!-- wp:group -->
 <div class="wp-block-group"><div class="wp-block-group__inner-container"><!-- wp:paragraph -->
