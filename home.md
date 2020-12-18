@@ -16,5 +16,3 @@
 **[Video](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
 
 **[Ressourcen](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/links)**
-
-**[UX / UI](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/UX)**
