@@ -1,7 +1,5 @@
 **Augmented Board Game**
 
-**[Backend API](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Backend-API)**
-
 **[Environment](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Environment)**
 
 **[Game Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)**
