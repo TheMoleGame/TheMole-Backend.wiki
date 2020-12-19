@@ -27,120 +27,78 @@
 - `W`: WEEKDAY, Wochentag
 
 **evidences:**
+
 **1. weapons:**
-- {name: Messer, type: W, subtype: O}
-- {name: Axt, type: W, subtype: O}
-- {name: Pistole, type: W, subtype: O}
-- {name: Hammer, type: W, subtype: O}
-- {name: Bronze, type: W, subtype: CR}
-- {name: Kupfer, type: W, subtype: CR}
-- {name: Messing, type: W, subtype: CR}
-- {name: Silber, type: W, subtype: CR}
-- {name: Neu, type: W, subtype: CN}
-- {name: Gut, type: W, subtype: CN}
-- {name: Abgenutzt, type: W, subtype: CN}
+- {`name`: `Messer`, `type`: `W`, `subtype`: `O`}
+- {`name`: `Axt`, `type`: `W`, `subtype`: `O`}
+- {`name`: `Pistole`, `type`: `W`, `subtype`: `O`}
+- {`name`: `Hammer`, `type`: `W`, `subtype`: `O`}
+- {`name`: `Bronze`, `type`: `W`, `subtype`: `CR`}
+- {`name`: `Kupfer`, `type`: `W`, `subtype`: `CR`}
+- {`name`: `Messing`, `type`: `W`, `subtype`: `CR`}
+- {`name`: `Silber`, `type`: `W`, `subtype`: `CR`}
+- {`name`: `Neu`, `type`: `W`, `subtype`: `CN`}
+- {`name`: `Gut`, `type`: `W`, `subtype`: `CN`}
+- {`name`: `Abgenutzt`, `type`: `W`, `subtype`: `CN`}
 
-**2. weapons:**
-- {name: Abgenutzt, type: W, subtype: CN}
+**2. crime scenes:**
+- {`name`: `See`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Höhle`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Schlachterei`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Friedhof`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Brücke`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Kanalisation`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Wald`, `type`: `CS`, `subtype`: `L`}
+- {`name`: `Eisig`, `type`: `CS`, `subtype`: `TE`}
+- {`name`: `Kalt`, `type`: `CS`, `subtype`: `TE`}
+- {`name`: `Heiß`, `type`: `CS`, `subtype`: `TE`}
+- {`name`: `Schwül`, `type`: `CS`, `subtype`: `TE`}
+- {`name`: `West End`, `type`: `CS`, `subtype`: `DT`}
+- {`name`: `Westminster`, `type`: `CS`, `subtype`: `DT`}
 
-def create_crime_scenes():
-    crime_scenes = [
-        # Location
-        Evidence(name='See', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Höhle', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Schlachterei', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Friedhof', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Brücke', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Kanalisation', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
-        Evidence(name='Wald', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.LOCATION),
+**3. offenders:**
+- {`name`: `Mantel`, `type`: `O`, `subtype`: `CG`}
+- {`name`: `Hut`, `type`: `O`, `subtype`: `CG`}
+- {`name`: `Umhang`, `type`: `O`, `subtype`: `CG`}
+- {`name`: `Anzug`, `type`: `O`, `subtype`: `CG`}
+- {`name`: `Winzig`, `type`: `O`, `subtype`: `S`}
+- {`name`: `Klein`, `type`: `O`, `subtype`: `S`}
+- {`name`: `Durchschnitt`, `type`: `O`, `subtype`: `S`}
+- {`name`: `Groß`, `type`: `O`, `subtype`: `S`}
+- {`name`: `Riesig`, `type`: `O`, `subtype`: `S`}
+- {`name`: `Narbe`, `type`: `O`, `subtype`: `CC`}
+- {`name`: `Perücke`, `type`: `O`, `subtype`: `CC`}
+- {`name`: `Tattoo`, `type`: `O`, `subtype`: `CC`}
+- {`name`: `Siegelring`, `type`: `O`, `subtype`: `CC`}
+- {`name`: `Leberfleck`, `type`: `O`, `subtype`: `CC`}
 
-        # Temperature
-        Evidence(name='Eisig', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.TEMPERATURE),
-        Evidence(name='Kalt', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.TEMPERATURE),
-        Evidence(name='Heiß', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.TEMPERATURE),
-        Evidence(name='Schwül', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.TEMPERATURE),
+**4. times of crime:**
+- {`name`: `Montag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Dienstag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Mittwoch`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Donnerstag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Freitag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Samstag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `Sonntag`, `type`: `TC`, `subtype`: `W`}
+- {`name`: `am`, `type`: `TC`, `subtype`: `DE`}
+- {`name`: `pm`, `type`: `TC`, `subtype`: `DE`}
+- {`name`: `2`, `type`: `TC`, `subtype`: `TI`}
+- {`name`: `4`, `type`: `TC`, `subtype`: `TI`}
+- {`name`: `6`, `type`: `TC`, `subtype`: `TI`}
+- {`name`: `8`, `type`: `TC`, `subtype`: `TI`}
+- {`name`: `10`, `type`: `TC`, `subtype`: `TI`}
+- {`name`: `12`, `type`: `TC`, `subtype`: `TI`}
 
-        # District
-        Evidence(name='West End', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.DISTRICT),
-        Evidence(name='Westminster', evidence_type=EvidenceType.CRIME_SCENE, evidence_subtype=EvidenceSubtype.DISTRICT)
-    ]
-
-    for crime_scene in crime_scenes:
-        crime_scene.save()
-
-
-def create_offenders():
-    offenders = [
-        # Cloting
-        Evidence(name='Mantel', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CLOTHING),
-        Evidence(name='Hut', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CLOTHING),
-        Evidence(name='Umhang', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CLOTHING),
-        Evidence(name='Anzug', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CLOTHING),
-
-        # Size
-        Evidence(name='Winzig', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.SIZE),
-        Evidence(name='Klein', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.SIZE),
-        Evidence(name='Durchschnitt', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.SIZE),
-        Evidence(name='Groß', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.SIZE),
-        Evidence(name='Riesig', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.SIZE),
-
-        # Characteristic
-        Evidence(name='Narbe', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CHARACTERISTIC),
-        Evidence(name='Perücke', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CHARACTERISTIC),
-        Evidence(name='Tattoo', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CHARACTERISTIC),
-        Evidence(name='Siegelring', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CHARACTERISTIC),
-        Evidence(name='Leberfleck', evidence_type=EvidenceType.OFFENDER, evidence_subtype=EvidenceSubtype.CHARACTERISTIC)
-    ]
-
-    for offender in offenders:
-        offender.save()
-
-
-def create_time_of_crimes():
-    time_of_crimes = [
-        # Weekday
-        Evidence(name='Montag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Dienstag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Mittwoch', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Donnerstag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Freitag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Samstag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-        Evidence(name='Sonntag', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.WEEKDAY),
-
-        # Weekday
-        Evidence(name='am', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.DAYTIME),
-        Evidence(name='pm', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.DAYTIME),
-
-        # Time
-        Evidence(name='2', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME),
-        Evidence(name='4', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME),
-        Evidence(name='6', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME),
-        Evidence(name='8', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME),
-        Evidence(name='10', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME),
-        Evidence(name='12', evidence_type=EvidenceType.TIME_OF_CRIME, evidence_subtype=EvidenceSubtype.TIME)
-    ]
-
-    for time_of_crime in time_of_crimes:
-        time_of_crime.save()
-
-
-def create_means_of_escape():
-    means_of_escape = [
-        # Model
-        Evidence(name='Automobil', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.MODEL),
-        Evidence(name='Kutsche', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.MODEL),
-        Evidence(name='Hochrad', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.MODEL),
-        Evidence(name='Pferd', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.MODEL),
-
-        # Color
-        Evidence(name='Schwarz', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.COLOR),
-        Evidence(name='Weiß', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.COLOR),
-        Evidence(name='Kastanienbraun', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.COLOR),
-        Evidence(name='Rostrot', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.COLOR),
-
-        # Escape Route
-        Evidence(name='Norden', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.ESCAPE_ROUTE),
-        Evidence(name='Osten', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.ESCAPE_ROUTE),
-        Evidence(name='Süden', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.ESCAPE_ROUTE),
-        Evidence(name='Westen', evidence_type=EvidenceType.MEANS_OF_ESCAPE, evidence_subtype=EvidenceSubtype.ESCAPE_ROUTE),
-    ]
+**5. times of crime:**
+- {`name`: `Automobil`, `type`: `ME`, `subtype`: `M`}
+- {`name`: `Kutsche`, `type`: `ME`, `subtype`: `M`}
+- {`name`: `Hochrad`, `type`: `ME`, `subtype`: `M`}
+- {`name`: `Pferd`, `type`: `ME`, `subtype`: `M`}
+- {`name`: `Schwarz`, `type`: `ME`, `subtype`: `CR`}
+- {`name`: `Weiß`, `type`: `ME`, `subtype`: `CR`}
+- {`name`: `Kastanienbraun`, `type`: `ME`, `subtype`: `CR`}
+- {`name`: `Rostrot`, `type`: `ME`, `subtype`: `CR`}
+- {`name`: `Norden`, `type`: `ME`, `subtype`: `ER`}
+- {`name`: `Osten`, `type`: `ME`, `subtype`: `ER`}
+- {`name`: `Süden`, `type`: `ME`, `subtype`: `ER`}
+- {`name`: `Westen`, `type`: `ME`, `subtype`: `ER`}
