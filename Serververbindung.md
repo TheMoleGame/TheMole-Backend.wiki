@@ -55,8 +55,9 @@ socket.on('players_turn', data => console.log('Its a new players turn. id: ', da
 */
 socket.on('occasion', data => console.log('player that has to choose occasions:', data['player_id']));
 
-// The following events are not fully implemented:
-socket.on('chaser_move', data => ...);
+socket.on('follower_move', data => console.log('follower field index:', data));
+
+// The following event is not fully implemented:
 socket.on('minigame', data => console.log('we now should start a minigame'));
 ```
 
