@@ -4,20 +4,22 @@
 <p>2/3 Spiel präsentation</p>
 <p>5 Minuten</p>
 
+<h4>Basic Story </h4>
+Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber einen Verräter beherbergt. Wenn die Fraktion ins Ziel kommt hat sie die Möglichkeit zu gewinnen indem sie alle Indizien richtig errät/gefunden hat.
 
-<h3>Appvideo</h3>
+<h2>Appvideo</h2>
 
 <p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
 <br><strong>Sprecher: </strong> Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
 
-
+![scene_couch](uploads/e1a66a1c1a067ab9c2faee98b9cfde60/scene_couch.png)
 <p><strong>Visuell:</strong> Avater Wohnzimmer  
 Zwischenszene von avatar Raum. Man sieht die keinen icons noch irgendwas anschauen facebook amazon whatsapp o.ä. und Auf dem Fernseher/Laptop läuft irgendein Youtubevideo. //Mit avatar figuren anstatt echte Menschen um zu verdeutlichen wie viele Teilnehmer und wie das Setup so aussehen könnte.  
 <br><strong>Sprecher:</strong>Stellt euch vor ihr sitzt gemütlich im Wohnzimmer und wollt zusammen was spielen. </p>
 
 <unser Dialog?>
 
-<p><strong>Visuell:</strong>Avater Wohnzimmer mit theMole  
+<p><strong>Visuell:</strong>Avatar Wohnzimmer mit theMole  
 Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fernseher/Laptop.  
 <br><strong>Sprecher:</strong> </p>
 
@@ -27,10 +29,18 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 <p><strong>Visuell:</strong> Handy Screen- Würfel screen  
 <br><strong>Sprecher: </strong>Würfel um vorwärts zu kommen und hoffe das du die Herausforderung schaffst um die Abkürzung zu erwischen.</p>
 
-
+<p><strong>Visuell:</strong> Handy Screen- Indizien teilen
 <p><br><strong>Sprecher: </strong> Deine gefundenen Indizien siehst nur du überlege dir gut mit wem du sie teilst.</p>
 
-<p>-- Technischer Aspekt</p>
+<!-- 
+<p><strong>Visuell:</strong> Handy Screen- Minigame
+<p><br><strong>Sprecher: </strong>Gewinne ein Mini-spiel um die Abkürzung zu finden</p>
+
+<p><strong>Visuell:</strong> Handy Screen- Modifikator
+<p><br><strong>Sprecher: </strong>Du hast eine Vermutung für die Zielkombination? Teste sie am Modifikator.</p>
+-->
+
+<h3>-- Technischer Aspekt</h3>
 
 <p>Eventuell nur screenshots nacheinander fade in</p>
 
@@ -41,7 +51,7 @@ Tech Stack: Nuxt, Python, pyllist, Javascript, Vue
 
 <p><br><strong>Sprecher: </strong>Wir haben einen Token login realisiert wir haben eine doppelt verkettete Liste in python genutzt um die Karte zu erstellen und transportieren die über JSON an das Frontend. </p>
 
-<p>Wir benutzen Websockets um mit den unterschiedlichen clients zu kommunizieren. Für die Karten Erstelleung haben wir openmaps als Basis benutzt um unsere Design Karten authentisch zu gestalten.</p>
+<p>Wir benutzen Websockets um mit den unterschiedlichen clients zu kommunizieren. Für die Karten Erstellung haben wir openmaps und fuzzy maps als Basis benutzt um unsere Karten authentisch zu gestalten.</p>
 
 
 
