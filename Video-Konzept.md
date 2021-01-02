@@ -33,7 +33,7 @@ p2:???<br>p1:Ja da muss man als Team vor einem Verfolger wegrennen bevor er eine
 p2:Ahh ok einer vom Team ist dann ein Verräter?<br>
 p1:Ja genau der mole<br>p2: ahh</p>
 
-<h3> Features </h3>
+<h3> Features - unvollständig/vielleicht auch welche Kürzen?</h3>
 <p>Aufblende 4 Spieler sitzen auf dem Sofa mit dem Tablet auf dem Tisch. Ein close up von einem Spieler der angestrengt auf das Tablet schaut während er würfelt. Die anderen schauen ihn angespannt an.
 <br>Schnitt<br>
 Man sieht die Teufel/Verfolger Figur hinter der Teamfigur. mit verdunkelungs Effekt.</p>
@@ -51,13 +51,12 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 <p><strong>Visuell:</strong> Handy Screen- Indizien teilen
 <p><br><strong>Sprecher: </strong> Deine gefundenen Indizien siehst nur du überlege dir gut mit wem du sie teilst.</p>
 
-<!-- 
 <p><strong>Visuell:</strong> Handy Screen- Minigame
 <p><br><strong>Sprecher: </strong>Gewinne ein Mini-spiel um die Abkürzung zu finden</p>
 
 <p><strong>Visuell:</strong> Handy Screen- Modifikator
 <p><br><strong>Sprecher: </strong>Du hast eine Vermutung für die Zielkombination? Teste sie am Modifikator.</p>
--->
+
 
 <h3>Technischer Aspekt</h3>
 
