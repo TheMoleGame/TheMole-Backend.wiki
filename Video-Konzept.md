@@ -8,7 +8,14 @@
 Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber einen Verräter beherbergt. Wenn die Fraktion ins Ziel kommt hat sie die Möglichkeit zu gewinnen indem sie alle Indizien richtig errät/gefunden hat.
 
 <h2>Appvideo</h2>
+<h4>Struktur</h4>
 
+1. intro
+1. Dialog
+1. Game features
+1. Technical details
+
+<h3>intro</h3>
 <p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
 <br><strong>Sprecher: </strong> Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
 
@@ -17,7 +24,19 @@ Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber ei
 Zwischenszene von avatar Raum. Man sieht die keinen icons noch irgendwas anschauen facebook amazon whatsapp o.ä. und Auf dem Fernseher/Laptop läuft irgendein Youtubevideo. //Mit avatar figuren anstatt echte Menschen um zu verdeutlichen wie viele Teilnehmer und wie das Setup so aussehen könnte.  
 <br><strong>Sprecher:</strong>Stellt euch vor ihr sitzt gemütlich im Wohnzimmer und wollt zusammen was spielen. </p>
 
-<unser Dialog?>
+<h3>Dialog</h3>
+
+<p>p1: Komm lass uns mole spielen :D<br>
+p2: hä? was ist das?<br>
+p1: Das ist so ein neues Brettspiel fürs Handy<br>
+p2:???<br>p1:Ja da muss man als Team vor einem Verfolger wegrennen bevor er einen erwischt, macht voll spaß, ist ein bisschen wie among us.<br>
+p2:Ahh ok einer vom Team ist dann ein Verräter?<br>
+p1:Ja genau der mole<br>p2: ahh</p>
+
+<h3> Features </h3>
+<p>Aufblende 4 Spieler sitzen auf dem Sofa mit dem Tablet auf dem Tisch. Ein close up von einem Spieler der angestrengt auf das Tablet schaut während er würfelt. Die anderen schauen ihn angespannt an.
+<br>Schnitt<br>
+Man sieht die Teufel/Verfolger Figur hinter der Teamfigur. mit verdunkelungs Effekt.</p>
 
 <p><strong>Visuell:</strong>Avatar Wohnzimmer mit theMole  
 Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fernseher/Laptop.  
@@ -40,7 +59,7 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 <p><br><strong>Sprecher: </strong>Du hast eine Vermutung für die Zielkombination? Teste sie am Modifikator.</p>
 -->
 
-<h3>-- Technischer Aspekt</h3>
+<h3>Technischer Aspekt</h3>
 
 <p>Eventuell nur screenshots nacheinander fade in</p>
 
@@ -53,22 +72,6 @@ Tech Stack: Nuxt, Python, pyllist, Javascript, Vue
 
 <p>Wir benutzen Websockets um mit den unterschiedlichen clients zu kommunizieren. Für die Karten Erstellung haben wir openmaps und fuzzy maps als Basis benutzt um unsere Karten authentisch zu gestalten.</p>
 
-
-
-
-<h3>Dialog</h3>
-
-
-<p>p1: Komm lass uns mole spielen :D<br>
-p2: hä? was ist das?<br>
-p1: Das ist so ein neues Brettspiel fürs Handy<br>
-p2:???<br>p1:Ja da muss man als Team vor einem Verfolger wegrennen bevor er einen erwischt, macht voll spaß, ist ein bisschen wie among us.<br>
-p2:Ahh ok einer vom Team ist dann ein Verräter?<br>
-p1:Ja genau der mole<br>p2: ahh</p>
-
-<p>Aufblende 4 Spieler sitzen auf dem Sofa mit dem Tablet auf dem Tisch. Ein close up von einem Spieler der angestrengt auf das Tablet schaut während er würfelt. Die anderen schauen ihn angespannt an.
-<br>Schnitt<br>
-Man sieht die Teufel/Verfolger Figur hinter der Teamfigur. mit verdunkelungs Effekt.</p>
 
 <h3>Notizen Ideen</h3>
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
