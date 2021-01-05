@@ -57,6 +57,19 @@ socket.on('occasion', data => console.log('player that has to choose occasions:'
 
 socket.on('follower_move', data => console.log('follower field index:', data));
 
+/* data: {'successful_validation': <Bool>}
+   If the validation was successful (is true) all players will get a message.
+   If the validation was unsuccessful (is false) the player who wanted to validate his clue will get a message
+*/
+socket.on('validation_result', data => console.log(data));
+
+/* data: {'from': <Integer>, 'evidence': <evidence>}
+   'from' is the player id from which you get the evidence (id=-1 is 'Scotland Yard')
+   'evidence' contains the complete object
+   TODO: Rename evidence to clue, Accept success value
+*/
+socket.on('receive_evidence', data => console.log(data));
+
 // The following event is not fully implemented:
 socket.on('minigame', data => console.log('we now should start a minigame'));
 ```
@@ -72,6 +85,15 @@ socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
 // you diced a five. This will trigger a "move" event on every client
 socket.emit('player_choice', {'type': 'dice', 'value': '5'})
 
+// This will trigger a "share-evidence" event. TODO: Rename evidence to clue
+socket.emit('player_choice', {'type': 'share-evidence', 'with': <player_name>, 'evidence': <evidence_name>})
+
+// This will trigger a "validate-evidence" event. TODO: Rename evidence to clue
+socket.emit('player_choice', {'type': 'validate-evidence', 'evidences': <List of evidence objects>})
+
+// This will trigger a "search-evidence" event. TODO: Rename evidence to clue, Accept success value
+socket.emit('player_choice', {'type': 'search-evidence', 'success': <Bool>})
+
 // You choosed the move_backwards 5 fields event
 socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
 
@@ -86,5 +108,6 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  * In case of move_forwards/move_backwards there should also be a "value" field containing the number of fields.
  * "value" should always be positive.
  * In case of skip player there should also be a "name" field, containing the name of the player. TODO: change to id
+ * In case of found evidence there should also be a "success" field, containing a Bool. TODO: Rename evidence to clue
  */
 ```
