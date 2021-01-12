@@ -74,5 +74,6 @@ Tech Stack: Nuxt, Python, pyllist, Javascript, Vue
 
 <h3>Notizen Ideen</h3>
 Zoom meeting als szene
+Finger / Cursor in der szene bei mehreren Screens.
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
 <p>Evtl: diskussionwas wir jetzt spielen einer pitched quasi?</p>
