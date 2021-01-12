@@ -10,10 +10,10 @@ Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber ei
 <h2>Appvideo</h2>
 <h4>Struktur</h4>
 
-1. Teaser
-1. Zoom Konfi
-1. Game features
-1. Technical details
+1. Teaser - Chris Mit atmosphärischer Msuk
+1. Zoom Konfi - alle
+1. Game features 
+1. Technical details - Power point
 
 <h3>intro</h3>
 <p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur/Teamfigur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
