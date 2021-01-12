@@ -10,13 +10,13 @@ Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber ei
 <h2>Appvideo</h2>
 <h4>Struktur</h4>
 
-1. intro
-1. Dialog
+1. Teaser
+1. Zoom Konfi
 1. Game features
 1. Technical details
 
 <h3>intro</h3>
-<p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur/teamfigur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
+<p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur/Teamfigur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
 <br><strong>Sprecher: </strong> Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
 
 ![scene_couch](uploads/e1a66a1c1a067ab9c2faee98b9cfde60/scene_couch.png)
@@ -24,14 +24,6 @@ Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber ei
 Zwischenszene von avatar Raum. Man sieht die keinen icons noch irgendwas anschauen facebook amazon whatsapp o.ä. und Auf dem Fernseher/Laptop läuft irgendein Youtubevideo. //Mit avatar figuren anstatt echte Menschen um zu verdeutlichen wie viele Teilnehmer und wie das Setup so aussehen könnte.  
 <br><strong>Sprecher:</strong>Stellt euch vor ihr sitzt gemütlich im Wohnzimmer und wollt zusammen was spielen. </p>
 
-<h3>Dialog</h3>
-
-<p>p1: Komm lass uns mole spielen :D<br>
-p2: hä? was ist das?<br>
-p1: Das ist so ein neues Brettspiel fürs Handy<br>
-p2:???<br>p1:Ja da muss man als Team vor einem Verfolger wegrennen bevor er einen erwischt, macht voll spaß, ist ein bisschen wie among us.<br>
-p2:Ahh ok einer vom Team ist dann ein Verräter?<br>
-p1:Ja genau der mole<br>p2: ahh</p>
 
 <h3> Features - unvollständig/vielleicht auch welche Kürzen?</h3>
 <p>Aufblende 4 Spieler sitzen auf dem Sofa mit dem Tablet auf dem Tisch. Ein close up von einem Spieler der angestrengt auf das Tablet schaut während er würfelt. Die anderen schauen ihn angespannt an.
@@ -77,3 +69,13 @@ Zoom meeting als szene
 Finger / Cursor in der szene bei mehreren Screens.
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
 <p>Evtl: diskussionwas wir jetzt spielen einer pitched quasi?</p>
+
+disregarded:
+<h3>Dialog</h3>
+
+<p>p1: Komm lass uns the mole spielen :D<br>
+p2: hä? was ist das?<br>
+p1: Das ist so ein neues Brettspiel fürs Handy<br>
+p2:???<br>p1:Ja da muss man als Team vor einem Verfolger wegrennen bevor er einen erwischt, macht voll spaß, ist ein bisschen wie among us.<br>
+p2:Ahh ok einer vom Team ist dann ein Verräter?<br>
+p1:Ja genau der mole<br>p2: ahh</p>
