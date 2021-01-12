@@ -16,7 +16,7 @@ Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber ei
 1. Technical details
 
 <h3>intro</h3>
-<p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
+<p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur/teamfigur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
 <br><strong>Sprecher: </strong> Fliehe als Team vor eurem Verfolger und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
 
 ![scene_couch](uploads/e1a66a1c1a067ab9c2faee98b9cfde60/scene_couch.png)
