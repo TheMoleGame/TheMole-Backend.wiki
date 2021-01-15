@@ -1,6 +1,7 @@
-- erst Bachelor dann Master
+- erst Bachelor dann Master Präsentationen
 - man kann die Begehung der Stände ein bisschen attraktiv gestalten (zB Leute einladen)
 - man darf sich auch die anderen Stände anschauen
 - Wunsch ist Kurzvorträge auf Englisch
 - "Messestand" auf Showtime-Seite soll als Archiv bestehen bleiben
 - Struktur vorgegeben
+- im MA 25% der Gesamtprojektnote
