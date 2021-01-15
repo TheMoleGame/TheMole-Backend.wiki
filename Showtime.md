@@ -1,3 +1,4 @@
+## Notizen Meeting
 - erst Bachelor dann Master Präsentationen
 - Stände wieder so -> analog zu (https://showtime.f4.htw-berlin.de/)
 - man kann die Begehung der Stände ein bisschen attraktiv gestalten, zB Leute einladen, Publikumsumfrage erstellen (-> Idee: vllt ein Gästebuch?)
@@ -13,3 +14,4 @@
 - es gibt einen Showtime-Discord-Server
 
 ## Showtime-Wiki
+https://wiki.htw-berlin.de/confluence/pages/viewpage.action?spaceKey=fb4imi&title=Showtime+Wintersemester+2020+-+2021
