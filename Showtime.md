@@ -1,3 +1,6 @@
 - erst Bachelor dann Master
-- man kann die Begehung der Stände ein bisschen attraktiv gestalten
+- man kann die Begehung der Stände ein bisschen attraktiv gestalten (zB Leute einladen)
 - man darf sich auch die anderen Stände anschauen
+- Wunsch ist Kurzvorträge auf Englisch
+- "Messestand" auf Showtime-Seite soll als Archiv bestehen bleiben
+- Struktur vorgegeben
