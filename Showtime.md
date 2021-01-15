@@ -1,7 +1,8 @@
 ## Notizen Meeting
 - erst Bachelor dann Master Präsentationen
 - Projektreihenfolge können wir festlegen (defaultmäßig wahrscheinlich die normale Nummerierung)
-- Stände wieder so -> analog zu (https://showtime.f4.htw-berlin.de/)
+- Stände wieder so -> analog zu (https://showtime.f4.htw-berlin.de/), aber fancier
+![Unbenannt](uploads/0a767886cf70ef9ca7f390ec9cc9ce9f/Unbenannt.JPG)
 - man kann die Begehung der Stände ein bisschen attraktiv gestalten, zB Leute einladen, Publikumsumfrage erstellen (-> Idee: vllt ein Gästebuch?)
 - man darf sich auch die anderen Stände anschauen
 - Wunsch ist Kurzvorträge auf Englisch
