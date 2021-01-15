@@ -30,4 +30,4 @@ Folien aus dem Meeting folgen im Wiki
 - bis 08.02. sollte der Großteil da sein (ab da können Betreuer Stände angucken)
 - endgültigen Projektnamen eintragen
 - einen Showtime-Ansprechpartner eintragen
-- **alle bitte 1x Notizen durchlesen, Wiki-Seite und Slides anschauen**
+- **@Gruppe bitte Notizen durchlesen & Wiki Seite im confluence anschauen - Slides von heute kommen erst noch**
