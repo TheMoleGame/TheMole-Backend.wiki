@@ -12,4 +12,4 @@
 - Kleinen ist auch sonst Ansprechpartner
 - es gibt einen Showtime-Discord-Server
 
-FOLIEN KOMMEN AUF DIE WIKISEITE
+## Showtime-Wiki
