@@ -9,5 +9,6 @@
 - am Stand kann es Breakoutrooms mit den Profs geben, wenn sie etwas genauer wissen wollen und es zu voll wird
 - 1 Showtime-Ansprechperson pro Gruppe
 - 50€ Auslagenerstattung -> Kleinen noch mal ansprechen
+- Kleinen ist auch sonst Ansprechpartner
 
 FOLIEN KOMMEN AUF DIE WIKISEITE
