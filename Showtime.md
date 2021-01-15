@@ -1,6 +1,6 @@
 - erst Bachelor dann Master Präsentationen
 - Stände wieder so -> analog zu (https://showtime.f4.htw-berlin.de/)
-- man kann die Begehung der Stände ein bisschen attraktiv gestalten (zB Leute einladen, Publikumsumfrage erstellen)
+- man kann die Begehung der Stände ein bisschen attraktiv gestalten, zB Leute einladen, Publikumsumfrage erstellen (-> Idee: vllt ein Gästebuch?)
 - man darf sich auch die anderen Stände anschauen
 - Wunsch ist Kurzvorträge auf Englisch
 - "Messestand" auf Showtime-Seite soll als Archiv bestehen bleiben
