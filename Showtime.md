@@ -15,3 +15,6 @@
 
 ## Showtime-Wiki
 https://wiki.htw-berlin.de/confluence/pages/viewpage.action?spaceKey=fb4imi&title=Showtime+Wintersemester+2020+-+2021
+
+## Slides
+Folien aus dem Meeting folgen im Wiki
