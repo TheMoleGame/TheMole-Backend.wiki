@@ -1,0 +1,3 @@
+- erst Bachelor dann Master
+- man kann die Begehung der Stände ein bisschen attraktiv gestalten
+- man darf sich auch die anderen Stände anschauen
