@@ -7,3 +7,6 @@
 - Struktur vorgegeben
 - im MA 25% der Gesamtprojektnote
 - am Stand kann es Breakoutrooms mit den Profs geben, wenn sie etwas genauer wissen wollen und es zu voll wird
+- 1 Showtime-Ansprechperson pro Gruppe
+
+FOLIEN KOMMEN AUF DIE WIKISEITE
