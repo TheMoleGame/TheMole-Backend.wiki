@@ -15,6 +15,7 @@
 - Kleinen ist auch sonst Ansprechpartner
 - es gibt einen Showtime-Discord-Server
 - 5 vorgeschriebene Menüpunkte: Overview / Features / Process / Repository / Future
+- md file editieren
 
 
 ## Showtime-Wiki
