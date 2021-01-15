@@ -16,6 +16,7 @@
 - es gibt einen Showtime-Discord-Server
 - 5 vorgeschriebene Menüpunkte: Overview / Features / Process / Repository / Future
 - md file editieren
+- Paul ist Showtime-Sprecher für die Master
 
 
 ## Showtime-Wiki
