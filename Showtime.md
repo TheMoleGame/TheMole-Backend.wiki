@@ -10,5 +10,6 @@
 - 1 Showtime-Ansprechperson pro Gruppe
 - 50€ Auslagenerstattung -> Kleinen noch mal ansprechen
 - Kleinen ist auch sonst Ansprechpartner
+- es gibt einen Showtime-Discord-Server
 
 FOLIEN KOMMEN AUF DIE WIKISEITE
