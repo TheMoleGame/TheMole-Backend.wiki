@@ -23,3 +23,9 @@ https://wiki.htw-berlin.de/confluence/pages/viewpage.action?spaceKey=fb4imi&titl
 
 ## Slides
 Folien aus dem Meeting folgen im Wiki
+
+## Todo
+- bis 03.02. Minimalversion Website geht live -> Introtext -> Kleinen nimmt immer wieder pull requests live
+- bis 08.02. sollte der Großteil da sein (ab da können Betreuer Stände angucken)
+- endgültigen Projektnamen eintragen
+- einen Showtime-Ansprechpartner eintragen
