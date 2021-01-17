@@ -46,8 +46,8 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 <p><strong>Visuell:</strong> Handy Screen- Minigame
 <p><br><strong>Sprecher: </strong>Gewinne ein Mini-spiel um die Abkürzung zu finden</p>
 
-<p><strong>Visuell:</strong> Handy Screen- Modifikator
-<p><br><strong>Sprecher: </strong>Du hast eine Vermutung für die Zielkombination? Teste sie am Modifikator.</p>
+<p><strong>Visuell:</strong> Handy Screen- Kombinator
+<p><br><strong>Sprecher: </strong>Schau dir die möglichen Zielkombinationen an und wenn du genügend Indizien hast, teste sie!</p>
 
 
 <h3>Technischer Aspekt</h3>
@@ -65,10 +65,10 @@ Tech Stack: Nuxt, Python, pyllist, Javascript, Vue
 
 
 <h3>Notizen Ideen</h3>
-Zoom meeting als szene
-Finger / Cursor in der szene bei mehreren Screens.
+Zoom meeting als Szene
+Finger / Cursor in der Szene bei mehreren Screens.
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
-<p>Evtl: diskussionwas wir jetzt spielen einer pitched quasi?</p>
+<p>Evtl: diskussion was wir jetzt spielen einer pitched quasi?</p>
 
 disregarded:
 <h3>Dialog</h3>
