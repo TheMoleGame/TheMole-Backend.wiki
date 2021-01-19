@@ -66,6 +66,7 @@ Problematik vom testen mit jeweils sovilen socket verbindungen.  Schwer vom back
 
 <p>Wir benutzen Websockets um mit den unterschiedlichen clients zu kommunizieren. Für die Karten Erstellung haben wir openmaps und fuzzy maps als Basis benutzt um unsere Karten authentisch zu gestalten.</p>
 
+Teilnehmer Folie
 
 <h3>Notizen Ideen</h3>
 Zoom meeting als Szene
