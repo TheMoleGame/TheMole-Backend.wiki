@@ -51,11 +51,13 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 
 
 <h3>Technischer Aspekt</h3>
+<p>Was waren die Vorgaben?</p>
 
 <p>Eventuell nur screenshots nacheinander fade in</p>
 
 <p><strong>Visuell: </strong>Präsentations slide Techstack</p>
 Tech Stack: Nuxt, Python, pyllist, Javascript, Vue, Heroku
+Tech stack kurz erklärt -wofür.
 Problematik vom testen mit jeweils sovilen socket verbindungen.  Schwer vom backend zu handlen.
 
 <br><p><strong>Sprecher:</strong> Wir haben das javascript Nuxt framework im frontend genutzt und python<br><strong>Visuell: </strong>Screenshot Token login</p>
