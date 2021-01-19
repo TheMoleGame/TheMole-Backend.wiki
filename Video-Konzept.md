@@ -74,6 +74,11 @@ Finger / Cursor in der Szene bei mehreren Screens.
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
 <p>Evtl: diskussion was wir jetzt spielen einer pitched quasi?</p>
 
+Neue Struktur:
+Teaser vom spiel
+Spiel erklären
+technische Erklärung
+
 disregarded:
 <h3>Dialog</h3>
 
