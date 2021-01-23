@@ -84,14 +84,15 @@ socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
 
 /* start game
    'token': <token>
-   'startposition': <index of field>
-   'test_choices': <list of occasions> (max. 2)
+   'startposition': <index of field> - OPTIONAL
+   'test_choices': <list of occasions> (max. 2) - OPTIONAL
                    occasion possibilities: 
                        'found_clue', 
                        'move_forwards', 
                        'simplify_dicing', 
                        'skip_player', 
                        'hinder_dicing'
+   'all_proofs': true/false (if all players should get all winner clues) - OPTIONAL
 */
 socket.emit('start_game', {'token': token, 'startposition': Index, 'test_choices': [OCCASIONS]})
 
