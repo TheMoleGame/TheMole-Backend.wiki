@@ -72,6 +72,11 @@ socket.on('receive_evidence', data => console.log(data));
 
 // The following event is not fully implemented:
 socket.on('minigame', data => console.log('we now should start a minigame'));
+
+/* data: {'winner': <"Mole"/"Team">, 'reason': <reason>}
+   'reason': "moriarty_caught_team", "hindered_team", "destroyed_enough_proofs", "validated_enough_proofs"
+*/
+socket.on('gameover', data => console.log(data));
 ```
 
 **Emitting Events**<br/>
