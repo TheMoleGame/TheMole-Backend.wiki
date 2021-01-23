@@ -82,6 +82,19 @@ socket.emit('create_game', '', data => console.log(data))
 // join game. Token is logged by the create game call. Multiple clients can connect to the same game
 socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
 
+/* start game
+   'token': <token>
+   'startposition': <index of field>
+   'test_choices': <list of occasions> (max. 2)
+                   occasion possibilities: 
+                       'found_clue', 
+                       'move_forwards', 
+                       'simplify_dicing', 
+                       'skip_player', 
+                       'hinder_dicing'
+*/
+socket.emit('start_game', {'token': token, 'startposition': Index, 'test_choices': [OCCASIONS]})
+
 // you diced a five. This will trigger a "move" event on every client
 socket.emit('player_choice', {'type': 'dice', 'value': '5'})
 
