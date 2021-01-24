@@ -134,7 +134,7 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
 ```
 
 ### Pantomime
-The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event.
+The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event. The desktop also receives a 'guess_pantomime' event.
 ```js
 # host_pantomime payload
 {
