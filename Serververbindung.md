@@ -1,17 +1,19 @@
-*Setup: `pip install python-socketio`*
+### Setup
+`pip install python-socketio`
 
-**SERVER STARTEN**
+### Starting the server
 1. `cd "\path\to\first\mole_backend\folder"`
 2. `python manage.py runserver`
 3. Öffne http://127.0.0.1:8000/ in deinem Browser
 
-**SERVERVERBINDUNG HERSTELLEN**<br/>
-*(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)*<br/>
+### Connecting to the server
+(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)
+
 ```js
 let socket = io.connect('https://ab-backend.herokuapp.com:443')
 ```
 
-**Subscribing Events**<br/>
+### Subscribing Events
 ```js
 /*
  * get player information during lobby. Data is an array of player infos. A player info contains the keys
@@ -79,7 +81,7 @@ socket.on('minigame', data => console.log('we now should start a minigame'));
 socket.on('gameover', data => console.log(data));
 ```
 
-**Emitting Events**<br/>
+### Emitting Events
 ```js
 // create game. This will also log the game token
 socket.emit('create_game', '', data => console.log(data))
