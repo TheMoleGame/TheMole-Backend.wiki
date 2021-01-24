@@ -131,7 +131,7 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  */
 ```
 
-**Pantomime**<br/>
+### Pantomime
 The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event.
 ```js
 # host_pantomime payload
@@ -162,9 +162,11 @@ When the round ends every player will receive an 'pantomime_result' event with t
 {
     'success': true/false, # whether all players guessed correctly
     'mistakes': [ # a list of mistakes by the players (empty if success == true)
-        'player_id': 1, # The id of the player who made the mistake
-        'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chosed the wrong answer
-        'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
+        {
+            'player_id': 1, # The id of the player who made the mistake
+            'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chosed the wrong answer
+            'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
+        }
     ],
     'solution_word': 'small_path', # The solution word
 }
