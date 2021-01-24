@@ -130,3 +130,42 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  * In case of found evidence there should also be a "success" field, containing a Bool. TODO: Rename evidence to clue
  */
 ```
+
+**Pantomime**<br/>
+The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event.
+```js
+# host_pantomime payload
+{
+    'solution_word': 'small_path', # The word to be pantomimed as string
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed (maybe ignored)
+    'category': 'escape_route', # The category of the words (maybe ignored)
+}
+
+# guess_pantomime payload
+{
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed
+    'category': 'escape_route', # The category of the words (maybe ignored)
+}
+```
+
+If one player thinks he knows the word he can emit a 'pantomime_choice' event with the following data:
+```js
+{
+    'guess': 'grotty_canal', # The word the player guessed
+}
+```
+
+The player can change his guess, but when every player has guessed, the round ends. The round also ends after one minute.
+
+When the round ends every player will receive an 'pantomime_result' event with the following data:
+```js
+{
+    'success': true/false, # whether all players guessed correctly
+    'mistakes': [ # a list of mistakes by the players (empty if success == true)
+        'player_id': 1, # The id of the player who made the mistake
+        'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chosed the wrong answer
+        'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
+    ],
+    'solution_word': 'small_path', # The solution word
+}
+```
