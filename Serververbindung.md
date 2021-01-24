@@ -164,7 +164,7 @@ When the round ends every player will receive an 'pantomime_result' event with t
     'mistakes': [ # a list of mistakes by the players (empty if success == true)
         {
             'player_id': 1, # The id of the player who made the mistake
-            'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chosed the wrong answer
+            'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chose the wrong answer
             'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
         }
     ],
