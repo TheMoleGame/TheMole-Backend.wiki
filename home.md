@@ -10,9 +10,6 @@
 
 **[Technisches Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Technical-Concept)**
 
-
-**[Serververbindung ](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/serververbindung)**
-
 **[Video](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
 
 **[Links](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/links)**
