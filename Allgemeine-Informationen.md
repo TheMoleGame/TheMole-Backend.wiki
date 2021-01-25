@@ -18,8 +18,8 @@ Das Ziel des Spiels ist es vor dem Mörder bei Scotland Yard anzukommen. Zudem m
 **Zu eurer Spielausstattung gehört:**
 
 - 1x Handbuch
-- 1x Würfelbrett
-- 3x Würfel
+- 8x Würfelbrett
+- 8x Würfel
 
 **Voraussetzungen**
 
