@@ -8,10 +8,10 @@
 **Technische Dokumentation**
 1. [[Setup]]
 2. [[Allgemeine Struktur]] <br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 2.1 [[Backend]] <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1.1 [[Datenbank]] <br/>
-        2.1.2 [[Klassenstruktur]] <br/>
-    2.2 [[Frontend]] <br/>
+&nbsp;&nbsp; 2.1 [[Backend]] <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1.1 [[Datenbank]] <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1.2 [[Klassenstruktur]] <br/>
+&nbsp;&nbsp; 2.2 [[Frontend]] <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.1 [[Navigation]] <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.2 [[Seiten]] <br/>
 3. [[Externe Bibliotheken]] <br/>
