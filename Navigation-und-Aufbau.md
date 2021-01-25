@@ -61,6 +61,39 @@ Die untere Leiste zeigt die Spieler an. Der weiß markierte Spielen ist immer de
 
 # Smartphonenavigation
 
-...
+Folgende Möglichkeiten stehen euch beim Spielen zur Verfügung:
+
+BILD
 
 
+1. **Rolle einsehen**
+
+Hier könnt ihr eure Rolle einsehen. Solltet ihr der Mole sein, dann haltet es geheim und fallt nicht auf.
+
+2. **Hinweise**
+
+Unter dem Button Hinweise könnt Ihr alle eure Hinweise sehen. Zu jeder Kategorie gibt es **drei** richtige Hinweise, die ihr finden müsst. Habt ihr alle Hinweise einer Kategorie gefunden, könnt Ihr diese unter "Beweis checken" verifizieren. 
+
+3. **Auswahlmenü**
+
+Wenn ihr an der Reihe seid, seht ihr dieses Auswahlmenü. Hier könnt Ihr zwischen **vier** Möglichkeiten wählen.
+
+3.1 **Würfeln**
+
+Um auf der Karte voran zu kommen könnt ihr hier Würfeln und die entsprechenden Schritte bestätigen (siehe Würfel und Würfelbrett).  
+
+3.2 **Hinweis suchen**
+
+Eine Möglichkeit an Hinweise zu kommen, ist es an seinem Zug hinweise zu suchen. Hier Würfelt Ihr mit dem Würfel und wenn ihr eine **sechs** würfelt. Findet ihr einen Hinweis. Bei Erfolg bestätigt dies auf eurem Smartphone.  
+
+3.3 **Hinweis teilen**
+
+Hier könnt Ihr Hinweise mit anderen Mitspielern teilen, um schneller Beweise zu verifizieren. Doch Vorsicht, gebt nicht immer der selben Person eure Hinweise, es könnte nämlich der "Mole" sein der eure Hinweise unbrauchbar macht.  
+
+3.4 **Beweis checken**
+
+Habt ihr alle drei Hinweise einer Kategorie, könnt Ihr hier einen Beweis sicherstellen. Denkt dran, bis zum Spielende muss euer Team 4 Beweise verifiziert haben. 
+
+4. **Popups**
+
+Solltest du neue Nachrichten haben oder eine andere wichtige Information steht an, wirst du auf dem Smartphone mittels eines Popup Fensters darüber benachrichtigt.
