@@ -21,7 +21,7 @@ Das Ziel des Spiels ist es vor dem Mörder bei Scotland Yard anzukommen. Zudem m
 - 1x Würfelbrett
 - 3x Würfel
 
-**Voraussetzungen **
+**Voraussetzungen**
 
 Jeder Spieler benötigt zusätzlich ein Smartphone und einen Rechner/Laptop/SmartTV mit einem Browser. 
 
@@ -31,4 +31,9 @@ BILD
 
 Auf den folgenden Seiten werden Regeln, Ablauf, Spielstart und Ende und vieles mehr erklärt.
 
-[[Navigation und Aufbau]]
+1. [[Navigation und Aufbau]]
+2. [[Spiel erstellen und beitreten]]
+3. [[Spielstart und erste Schritte]]
+4. [[Regeln und Ablauf]]
+5. [[Einstellungen]]
+
