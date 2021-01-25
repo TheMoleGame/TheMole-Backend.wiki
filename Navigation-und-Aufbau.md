@@ -22,4 +22,8 @@ Verlauf
 
 Spieler
 
+#Smartphonenavigation
+
+...
+
 
