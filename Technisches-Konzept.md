@@ -1,7 +1,7 @@
-**Technisches Konzept**
+# Technisches Konzept
 Wichtigste Anforderung ist eigentlich PWA Kompatibilität.
 
-*Frontend*
+## Frontend
 Framework Optionen
 
 Meta frameworks:
@@ -16,7 +16,7 @@ Frontend frameworks
 UI Frameworks
 * Tailwind als CSS framework
 
-*Backend*
+## Backend
 * Spring (Java)
 * laravel (php)
 * nodejs (js)
