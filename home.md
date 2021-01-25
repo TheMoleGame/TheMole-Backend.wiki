@@ -13,3 +13,9 @@
 **[Video](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
 
 **[Links](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/links)**
+
+**[Showtime](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Showtime)**
+
+**[Felder Tabelle](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Felder-Tabelle)**
+
+**[Video Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
