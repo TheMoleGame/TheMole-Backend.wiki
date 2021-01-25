@@ -3,6 +3,7 @@
 1. [[Analyse]]
 2. [[Konzeption]]
    - 2.1 [[Prozess]]
+   - 2.2 [[Technisches Konzept]]
 3. [[Mockups]]
 4. [[Produktanforderungen]]
 
