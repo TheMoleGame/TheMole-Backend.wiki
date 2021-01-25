@@ -10,8 +10,9 @@
 1. [[Setup]]
 2. [[Allgemeine Struktur]] <br/>
    - 2.1 [[Backend]] <br/>
-     - 2.1.1 [[Datenbank]] <br/>
-     - 2.1.2 [[Klassenstruktur]] <br/>
+     - 2.1.1 [[Serververbindung]] <br/>
+     - 2.1.2 [[Datenbank]] <br/>
+     - 2.1.3 [[Klassenstruktur]] <br/>
    - 2.2 [[Frontend]] <br/>
      - 2.2.1 [[Navigation]] <br/>
      - 2.2.2 [[Seiten]] <br/>
