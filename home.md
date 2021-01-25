@@ -1,6 +1,6 @@
-#Augmented Board Game
+# Augmented Board Game
 
-##Aktive Seiten:
+## Aktive Seiten:
 
 **[Konzeption](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)**
 
