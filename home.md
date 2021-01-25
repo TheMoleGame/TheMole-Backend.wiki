@@ -1,8 +1,8 @@
-**Augmented Board Game**
+#Augmented Board Game
 
-**[Environment](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Environment)**
+##Aktive Seiten:
 
-**[Game Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)**
+**[Konzeption](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)**
 
 **[Prozess](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Prozess)**
 
