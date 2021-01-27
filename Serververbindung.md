@@ -56,7 +56,7 @@ or
 {
     'token': <token>, // The token of the game (required)
     'startposition': <index>, // The index of the team start position (default: 4)
-    'test_choices': [OCCASIONS], // a list of possible test occasions (default: all)
+    'test_choices': [OCCASIONS], // a list of possible test occasions. Max. 2. Possible occasions: ['found_clue', 'move_forwards', 'simplify_dicing', 'skip_player', 'hinder_dicing'](default: all)
     'enable_minigames': true/false, // whether to enable minigames or not (default: false)
 }
 ```
@@ -67,7 +67,7 @@ Every player receives a `init` event, when the host starts the game. You also re
 **Payload**
 ```js
 {
-    'player_id': 0, // The player id of the receiving client
+    'player_id': <player-id>, // The player id of the receiving client as integer
     'is_mole': true / false, // whether you are the mole or not
     'clues': [ // a list of clues, that are initially given for this player
         { /* TODO */ }
@@ -120,13 +120,9 @@ socket.on('gameover', data => console.log(data));
 
 ## Host -> Backend Events
 
-
 ## Client -> Backend Events
 TODO
 ```js
-// join game. Token is logged by the create game call. Multiple clients can connect to the same game
-socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
-
 /* start game
    'token': <token>
    'startposition': <index of field> - OPTIONAL
