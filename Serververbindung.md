@@ -72,9 +72,6 @@ socket.on('validation_result', data => console.log(data));
 */
 socket.on('receive_evidence', data => console.log(data));
 
-// The following event is not fully implemented:
-socket.on('minigame', data => console.log('we now should start a minigame'));
-
 /* data: {'winner': <"Mole"/"Team">, 'reason': <reason>}
    'reason': "moriarty_caught_team", "hindered_team", "destroyed_enough_proofs", "validated_enough_proofs"
 */
@@ -154,43 +151,54 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  */
 ```
 
-### Pantomime
-The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event. The host also receives a 'guess_pantomime' event.
+### Host Pantomime
+The player moving to/over a shortcut field receives a `host_pantomime` event, while all the other players receive a `guess_pantomime` event (with start == false). The host also receives a `guess_pantomime` event.
+
+**Payload**
+
 ```js
-# host_pantomime payload
 {
     'solution_word': 'small_path', # The word to be pantomimed as string
     'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed (maybe ignored)
     'category': 'escape_route', # The category of the words (maybe ignored)
 }
+```
 
-# guess_pantomime payload
+### Guess Pantomime
+When a player moves over/to a shortcut field, all the other players receive a `guess_pantomime` event.
+
+**Payload**
+```js
 {
-    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed
-    'category': 'escape_route', # The category of the words (maybe ignored)
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed
+    'category': 'escape_route', // The category of the words (maybe ignored)
 }
 ```
 
-If one player thinks he knows the word he can emit a 'pantomime_choice' event with the following data:
+### Pantomime Choice
+If one player thinks he knows the word he can emit a `pantomime_choice` event.
+
+**Payload**
 ```js
 {
-    'guess': 'grotty_canal', # The word the player guessed
+    'guess': 'grotty_canal' // The word the player guessed
 }
 ```
 
-The player can change his guess, but when every player has guessed, the round ends. The round also ends after one minute.
+Additional `pantomime_choice` events will overwrite older events. When every player has guessed, the round ends. The round also ends after one minute.
 
-When the round ends every player will receive an 'pantomime_result' event with the following data:
+### Pantomime Result
+When the round ends every player will receive an `pantomime_result` event.
 ```js
 {
-    'success': true/false, # whether all players guessed correctly
-    'mistakes': [ # a list of mistakes by the players (empty if success == true)
+    'success': true/false, // whether all players guessed correctly
+    'player_results': [ // a list of results for each player. The hosting player and disconnected players are omitted
         {
-            'player_id': 1, # The id of the player who made the mistake
-            'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chose the wrong answer
-            'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
+            'player_id': <player-id>, // The id of the player
+            'success': true / false, // Whether this player guessed correctly
+            'guess': 'grotty_canal', // The guess of the player. null if no guess is given.
         }
     ],
-    'solution_word': 'small_path', # The solution word
+    'solution_word': 'small_path', // The solution word
 }
 ```
