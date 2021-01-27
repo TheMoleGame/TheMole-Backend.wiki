@@ -61,8 +61,8 @@ or
 }
 ```
 
-### Init Game
-Every player receives a `init` event, when the host starts the game. You also receive an `init` event, when rejoining.
+### Init Client
+Every player receives an `init` event, when the host starts the game. You also receive an `init` event, when rejoining.
 
 **Payload**
 ```js
@@ -76,14 +76,36 @@ Every player receives a `init` event, when the host starts the game. You also re
 }
 ```
 
+## Client Information
+
+### Move
+Whenever the team position changes (because of dicing, occasions or minigames), all clients receive a `move` event.
+
+**Payload**
+```js
+<field-index> // an integer specifying the position of the team
+```
+
+### Players Turn
+When a player ends his turn, all clients receive a `players_turn` event, that specifies the next player to move.
+
+**Payload**
+```js
+{
+    'player_id': <player-id>, // the id of the next player to move
+    'movement_modifier': 'normal', 'hinder' or 'simplify' // whether the next dicing is hindered or simplified
+}
+```
+
+### Moriarty Move
+Whenever Moriarty moves all clients receive a `moriarty_move` event, specifying the position of Moriarty.
+
+**Payload**
+```js
+<moriarty-position> // a single integer, specifying the position of moriarty
+```
 
 ```js
-// data is the new field index
-socket.on('move', data => console.log('new field index: ', data))
-
-// data: {'id': <id>}, where <id> is the player id of the player that has to dice, ...
-socket.on('players_turn', data => console.log('Its a new players turn. id: ', data['id']))
-
 /*
   data: {
       'player_id': <player_id>,
@@ -96,8 +118,6 @@ socket.on('players_turn', data => console.log('Its a new players turn. id: ', da
   of options the player has to choose from.
 */
 socket.on('occasion', data => console.log('player that has to choose occasions:', data['player_id']));
-
-socket.on('follower_move', data => console.log('follower field index:', data));
 
 /* data: {'successful_validation': <Bool>}
    If the validation was successful (is true) all players will get a message.
@@ -118,37 +138,39 @@ socket.on('receive_evidence', data => console.log(data));
 socket.on('gameover', data => console.log(data));
 ```
 
+## Player Choice
+When it's a players turn he has to send a `player_choice` event, specifying one of four possible actions.
+
+**Payload**
+The payload can have one of the following forms:
+```js
+{
+    'player_choice': 'dice', // the player has diced
+    'value': <value> // the dice number
+}
+// or
+{
+    'player_choice': 'share-clue', // the player shares a clue with another player
+    'with': <player-id>, // the id of the player to send the clue
+    'clue': <clue-name> // the name of the clue to share
+}
+// or
+{
+    'player_choice': 'validate-clues', // the player validates a proof
+    'clues': [ { /* TODO */ } ] // list of clues to validate
+}
+// or
+{
+    'player_choice': 'search-clue', // the player searched for a clue
+    'success': true or false, // the player decides himself, whether he succeeded
+}
+```
+
 ## Host -> Backend Events
 
 ## Client -> Backend Events
 TODO
 ```js
-/* start game
-   'token': <token>
-   'startposition': <index of field> - OPTIONAL
-   'test_choices': <list of occasions> (max. 2) - OPTIONAL
-                   occasion possibilities: 
-                       'found_clue', 
-                       'move_forwards', 
-                       'simplify_dicing', 
-                       'skip_player', 
-                       'hinder_dicing'
-   'all_proofs': true/false (if all players should get all winner clues) - OPTIONAL
-*/
-socket.emit('start_game', )
-
-// you diced a five. This will trigger a "move" event on every client
-socket.emit('player_choice', {'type': 'dice', 'value': '5'})
-
-// This will trigger a "share-evidence" event. TODO: Rename evidence to clue
-socket.emit('player_choice', {'type': 'share-evidence', 'with': <player_name>, 'evidence': <evidence_name>})
-
-// This will trigger a "validate-evidence" event. TODO: Rename evidence to clue
-socket.emit('player_choice', {'type': 'validate-evidence', 'evidences': <List of evidence objects>})
-
-// This will trigger a "search-evidence" event. TODO: Rename evidence to clue, Accept success value
-socket.emit('player_choice', {'type': 'search-evidence', 'success': <Bool>})
-
 // You choosed the move_backwards 5 fields event
 socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
 
