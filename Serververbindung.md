@@ -158,9 +158,9 @@ The player moving to/over a shortcut field receives a `host_pantomime` event, wh
 
 ```js
 {
-    'solution_word': 'small_path', # The word to be pantomimed as string
-    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed (maybe ignored)
-    'category': 'escape_route', # The category of the words (maybe ignored)
+    'solution_word': 'small_path', // The word to be pantomimed as string
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed (maybe ignored)
+    'category': 'escape_route' // The category of the words (maybe ignored)
 }
 ```
 
