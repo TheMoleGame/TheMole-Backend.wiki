@@ -1,43 +1,83 @@
 ## Setup
-`pip install python-socketio`
+1. `pip install -r requirements.txt`
+2. `python3 manage.py runserver`
+3. open http://127.0.0.1:8000/ in your Browser
 
-## Starting the server
-1. `cd "\path\to\first\mole_backend\folder"`
-2. `python manage.py runserver`
-3. Öffne http://127.0.0.1:8000/ in deinem Browser
-
-## Connecting to the server
-(ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)
-
+To connect to our heroku server as a client:
 ```js
 let socket = io.connect('https://ab-backend.herokuapp.com:443')
 ```
 
-## Subscribing Events
+## Lobby and Hosting a Game
+### Create Game
+To create a game, emit the `create_game` event with an empty string message.
+
+**Payload**
+
+The payload has to be an empty string and cannot be omitted.
+
+**Return Value**
+
+Returns the game token of the created game.
+
+### Join Game
+When a client wants to join a game in lobby state, he can emit a `join_game` event. This event is also useful to rejoin a game after disconnect. When a player wants to rejoin, he has to use the same name.
+
+**Payload**
 ```js
-/*
- * get player information during lobby. Data is an array of player infos. A player info contains the keys
- * 'player_id' and 'name'.
- * data = [
- *     {'player_id': 0, 'name': 'Lena'},
- *     {'player_id': 1, 'name': 'Johannes'}
- * ]
- */
-socket.on('player_infos', data => console.log(data))
+{
+    'token': <game-token>, // the token of the game to join
+    'name': <player-name> // the player name as string 
+}
+```
 
-/* init data should be something like:
- * {
- *     'player_id': 0,
- *     'is_mole': false,
- *     'map': ...,
- *     'players': [
- *         {'player_id': 0, 'name': 'Shari'}
- *         {'player_id': 1, 'name': 'Kevin'}
- *     ]
- * }
- */
-socket.on('init', data => console.log(data))
+### Player Infos
+This event is emitted by the server, when a new player connects to a game in lobby state or when a player of this game disconnects.
 
+**Payload**
+```js
+[
+    {
+        'name': <player-name> // the name of the player as string
+        'player_id': <player-id> // the player id created by the server as integer
+    }
+]
+```
+
+### Start Game
+To start a game in lobby state, emit the `start_game` event. 
+
+**Payload**
+
+A single string containing the game token or a dictionary:
+```js
+<token>
+or
+{
+    'token': <token>, // The token of the game (required)
+    'startposition': <index>, // The index of the team start position (default: 4)
+    'test_choices': [OCCASIONS], // a list of possible test occasions (default: all)
+    'enable_minigames': true/false, // whether to enable minigames or not (default: false)
+}
+```
+
+### Init Game
+Every player receives a `init` event, when the host starts the game. You also receive an `init` event, when rejoining.
+
+**Payload**
+```js
+{
+    'player_id': 0, // The player id of the receiving client
+    'is_mole': true / false, // whether you are the mole or not
+    'clues': [ // a list of clues, that are initially given for this player
+        { /* TODO */ }
+    ],
+    'rejoin': true / false // whether this init is send, because of a rejoin or normal join
+}
+```
+
+
+```js
 // data is the new field index
 socket.on('move', data => console.log('new field index: ', data))
 
@@ -79,27 +119,7 @@ socket.on('gameover', data => console.log(data));
 ```
 
 ## Host -> Backend Events
-### Create Game
-To create a game, emit the `create_game` event with an empty string message.
 
-**Payload**
-
-The payload has to be an empty string and cannot be omitted.
-
-**Return Value**
-
-Returns the game token of the created game.
-
-### Start Game
-To start a game, emit the `start_game` event. The payload can be a single string containing the game token or an dictionary with the following keys:
-```js
-{
-    'token': token, // The token of the game (required)
-    'startposition': Index, // The index of the team start position (default: 4)
-    'test_choices': [OCCASIONS], // a list of possible test occasions (default: all)
-    'enable_minigames': true/false, // whether to enable minigames or not (default: false)
-}
-```
 
 ## Client -> Backend Events
 TODO
