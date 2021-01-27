@@ -151,11 +151,12 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  */
 ```
 
+## Pantomime
+
 ### Host Pantomime
 The player moving to/over a shortcut field receives a `host_pantomime` event, while all the other players receive a `guess_pantomime` event (with start == false). The host also receives a `guess_pantomime` event.
 
 **Payload**
-
 ```js
 {
     'solution_word': 'small_path', // The word to be pantomimed as string
@@ -165,15 +166,22 @@ The player moving to/over a shortcut field receives a `host_pantomime` event, wh
 ```
 
 ### Guess Pantomime
-When a player moves over/to a shortcut field, all the other players receive a `guess_pantomime` event.
+When a player moves over/to a shortcut field, all the other players receive a `guess_pantomime` event (with `start == false`). If the hosting player starts the game, all other clients receive another `guess_pantomime` event (with `start == true`).
 
 **Payload**
 ```js
 {
     'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed
     'category': 'escape_route', // The category of the words (maybe ignored)
+    'start': false / true // true, if the game starts, false before the hosting player starts the game
 }
 ```
+
+### Pantomime Start
+After some time the hosting player can start the pantomime game by emitting an `pantomime_start` event. This will lead to an `guess_pantomime` with `start == true` event for all other clients.
+
+**Payload**
+The payload has to be an empty string and can not be omitted.
 
 ### Pantomime Choice
 If one player thinks he knows the word he can emit a `pantomime_choice` event.
