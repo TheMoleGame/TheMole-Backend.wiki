@@ -1,19 +1,19 @@
-### Setup
+## Setup
 `pip install python-socketio`
 
-### Starting the server
+## Starting the server
 1. `cd "\path\to\first\mole_backend\folder"`
 2. `python manage.py runserver`
 3. Öffne http://127.0.0.1:8000/ in deinem Browser
 
-### Connecting to the server
+## Connecting to the server
 (ggf. "https://cdn.socket.io/socket.io-1.4.5.js" im Script einbinden)
 
 ```js
 let socket = io.connect('https://ab-backend.herokuapp.com:443')
 ```
 
-### Subscribing Events
+## Subscribing Events
 ```js
 /*
  * get player information during lobby. Data is an array of player infos. A player info contains the keys
@@ -81,11 +81,32 @@ socket.on('minigame', data => console.log('we now should start a minigame'));
 socket.on('gameover', data => console.log(data));
 ```
 
-### Emitting Events
-```js
-// create game. This will also log the game token
-socket.emit('create_game', '', data => console.log(data))
+## Host -> Backend Events
+### Create Game
+To create a game, emit the `create_game` event with an empty string message.
 
+**Payload**
+
+The payload has to be an empty string and cannot be omitted.
+
+**Return Value**
+
+Returns the game token of the created game.
+
+### Start Game
+To start a game, emit the `start_game` event. The payload can be a single string containing the game token or an dictionary with the following keys:
+```js
+{
+    'token': token, // The token of the game (required)
+    'startposition': Index, // The index of the team start position (default: 4)
+    'test_choices': [OCCASIONS], // a list of possible test occasions (default: all)
+    'enable_minigames': true/false, // whether to enable minigames or not (default: false)
+}
+```
+
+## Client -> Backend Events
+TODO
+```js
 // join game. Token is logged by the create game call. Multiple clients can connect to the same game
 socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
 
@@ -101,7 +122,7 @@ socket.emit('join_game', {'token': '<some token>', 'name': 'bruno'})
                        'hinder_dicing'
    'all_proofs': true/false (if all players should get all winner clues) - OPTIONAL
 */
-socket.emit('start_game', {'token': token, 'startposition': Index, 'test_choices': [OCCASIONS]})
+socket.emit('start_game', )
 
 // you diced a five. This will trigger a "move" event on every client
 socket.emit('player_choice', {'type': 'dice', 'value': '5'})
@@ -134,7 +155,7 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
 ```
 
 ### Pantomime
-The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event. The desktop also receives a 'guess_pantomime' event.
+The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event. The host also receives a 'guess_pantomime' event.
 ```js
 # host_pantomime payload
 {
