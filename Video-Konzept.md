@@ -5,7 +5,8 @@
 <p>5 Minuten</p>
 
 <h4>Basic Story </h4>
-Brettspiel mit zwei Fraktionen wobei eine vor der anderen wegrennt dabei aber einen Verräter beherbergt. Wenn die Fraktion ins Ziel kommt hat sie die Möglichkeit zu gewinnen indem sie alle Indizien richtig errät/gefunden hat.
+Brettspiel mit zwei Fraktionen, wobei das Spielerteam vor Moriarty wegrennt dabei aber einen Verräter beherbergt. Wenn das Spielerteam ins Ziel kommt hat gewinnt es wenn sie 4 Indizien richtig kombiniert hat.
+
 
 <h2>Appvideo</h2>
 <h4>Struktur</h4>
