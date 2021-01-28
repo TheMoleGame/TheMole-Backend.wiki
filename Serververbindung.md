@@ -59,9 +59,8 @@ socket.on('occasion', data => console.log('player that has to choose occasions:'
 
 socket.on('follower_move', data => console.log('follower field index:', data));
 
-/* data: {'successful_validation': <Bool>}
-   If the validation was successful (is true) all players will get a message.
-   If the validation was unsuccessful (is false) the player who wanted to validate his clue will get a message
+/* data: {'successful_validation': <Bool>, 'validation_status': <status>, 'player_id': <ID>, 'clues': <List of clues>}
+   'validation_status': 'new_validation' (+), 'different_clue_types' (-), 'not_in_inventory' (-), 'already_verified' (-)
 */
 socket.on('validation_result', data => console.log(data));
 
