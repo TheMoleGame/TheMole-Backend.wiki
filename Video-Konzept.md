@@ -16,6 +16,18 @@ Brettspiel mit zwei Fraktionen, wobei das Spielerteam vor Moriarty wegrennt dabe
 1. Game features 
 1. Technical details - Power point
 
+Neue Struktur:
+Teaser vom spiel
+Spiel erklären
+technische Erklärung
+
+<h2>Präsentation</h2>
+<h3>Notizen</h3>
+Was waren die Vorgaben?
+Teilnehmer Folie
+[Hier die erste Version Power Point ](https://1drv.ms/p/s!Aq7tsEnGP_1cgfh9rWPOcaa4w9SEOw?e=iFmKV9)
+
+
 <h3>intro</h3>
 <p><strong>Visuell:</strong> Man sieht die Karte im Fullscreen und die Figur/Teamfigur rennt vor dem Verfolger weg, der Verfolger hinterher. [-Cool wären Animationen der Figuren]
 <br><strong>Sprecher: </strong> Flieht im Team vor Moriarty und sammelt währenddessen Indizien über ihn. Aber aufgepasst ihr habt einen Verräter unter euch. </p>
@@ -51,34 +63,12 @@ Jetzt sieht man die client Screens von theMole und den Desktopscreen auf dem Fer
 <p><br><strong>Sprecher: </strong>Schau dir die möglichen Zielkombinationen an und wenn du genügend Indizien hast, teste sie!</p>
 
 
-<h3>Technischer Aspekt</h3>
-<p>Was waren die Vorgaben?</p>
-
-<p>Eventuell nur screenshots nacheinander fade in</p>
-
-<p><strong>Visuell: </strong>Präsentations slide Techstack</p>
-Tech Stack: Nuxt, Python, pyllist, Javascript, Vue, Heroku
-Tech stack kurz erklärt -wofür.
-Problematik vom testen mit jeweils sovilen socket verbindungen.  Schwer vom backend zu handlen.
-
-<br><p><strong>Sprecher:</strong> Wir haben das javascript Nuxt framework im frontend genutzt und python<br><strong>Visuell: </strong>Screenshot Token login</p>
-
-<p><br><strong>Sprecher: </strong>Wir haben einen Token login realisiert wir haben eine doppelt verkettete Liste in python genutzt um die Karte zu erstellen und transportieren die über JSON an das Frontend. </p>
-
-<p>Wir benutzen Websockets um mit den unterschiedlichen clients zu kommunizieren. Für die Karten Erstellung haben wir openmaps und fuzzy maps als Basis benutzt um unsere Karten authentisch zu gestalten.</p>
-
-Teilnehmer Folie
-
 <h3>Notizen Ideen</h3>
 Zoom meeting als Szene
 Finger / Cursor in der Szene bei mehreren Screens.
 <p>Eventuell Spielspielen mit corona Einschränkungen.</p>
 <p>Evtl: diskussion was wir jetzt spielen einer pitched quasi?</p>
 
-Neue Struktur:
-Teaser vom spiel
-Spiel erklären
-technische Erklärung
 
 disregarded:
 <h3>Dialog</h3>
