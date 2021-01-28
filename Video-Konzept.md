@@ -16,10 +16,11 @@ Brettspiel mit zwei Fraktionen, wobei das Spielerteam vor Moriarty wegrennt dabe
 1. Game features 
 1. Technical details - Power point
 
-Neue Struktur:
-Teaser vom spiel
-Spiel erklären
-technische Erklärung
+Zweite Überlegung  
+
+1. Teaser vom spiel
+1. Spiel erklären
+1. technische Erklärung
 
 <h2>Präsentation</h2>
 <h3>Notizen</h3>
