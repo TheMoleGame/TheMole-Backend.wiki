@@ -25,7 +25,8 @@ Zweite Überlegung
 <h2>Präsentation</h2>
 <h3>Notizen</h3>
 Was waren die Vorgaben?
-Teilnehmer Folie
+Teilnehmer Folie  
+
 [Hier die erste Version Power Point ](https://1drv.ms/p/s!Aq7tsEnGP_1cgfh9rWPOcaa4w9SEOw?e=iFmKV9)
 
 
