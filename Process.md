@@ -17,5 +17,9 @@ Once the game idea was established, the design was conceptualized using the Adob
 
 [image(s)]
 
+After the gameplay was determined, the other screens were designed and discussed in the design team. Afterwards, feedback from the entire team was gathered and integrated into the design.
+
+[images]
+
 
 ![image](uploads/7577f217427116220a0c4878d1df64cd/image.png)
