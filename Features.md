@@ -11,14 +11,11 @@ The other game relevant information is the game history, the display of the alre
 [image]
 
 - Adaptive music 
-- Own Map design
 - Minigame?
 - Occasions
-- Game Log
 - Clue configurator
 - Clue share System
 ##### Technical
-- Token Login
 - Rejoin capabilities
 - Debug mode
 - etc. ?
