@@ -13,5 +13,5 @@ Our team consists of seven people. The concept of the game idea was worked out a
 
 
 Anmerkung (Kevin):
-- Das der Mörder Moriaty ist, ist doch geheim und kommt doch erst am Ende raus, oder nicht?
+- Das der Mörder Moriaty ist, ist doch geheim und kommt doch erst am Ende raus, oder nicht? (siehe Bedienungsanleitung)
 - Das Team ist ein Scotland Yard Team und bekommt von Sherlock nur den Auftrag.
