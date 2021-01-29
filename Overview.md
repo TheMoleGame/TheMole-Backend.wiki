@@ -12,6 +12,7 @@ The goal of the game is to get to Scotland Yard before the murderer does. Also, 
 
 <h3>Game equipment/ What is needed</h3>
 <p>
+
 **Your game kit includes:**
 
 - 1x manual
