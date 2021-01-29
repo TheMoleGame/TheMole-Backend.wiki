@@ -20,9 +20,8 @@ The other game relevant information is the game history, the display of the alre
 
 [image]
 
+During the game there is a possibility to turn on and off background music. This is to support the gaming experience. Since the story of "The Mole" is about solving murder cases in the late 19th and early 20th century, the music was chosen to be mystical and dark. As soon as Professor Moriarty gets dangerously close to the team, the music becomes more dramatic.
 
-
-- Adaptive music 
 ##### Technical
 - Rejoin capabilities
 - Debug mode
