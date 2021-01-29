@@ -2,9 +2,7 @@ https://htw-imi-showtime.github.io/ws20/bachelor/b0-template-project/process/
 https://htw-imi-showtime.github.io/ss20/
 https://github.com/htw-imi-showtime/showtime-website
 
-Strukturierung Website(Kevin)
-
-# Overview 
+# Overview (Chris)
 
 - Spielgeschichte
 - Ziel des Spiels
@@ -12,13 +10,13 @@ Strukturierung Website(Kevin)
 
 # Features 
 
-## Technische Features
+## Technische Features (Bruno, Chris)
 
 - Rejoin capabilities
 - Debug mode
 - adaptive Musik
 
-## Bedienungsanleitung
+## Bedienungsanleitung (Kevin)
 - Spielausstattung
 - Spielplan, Spielfiguren
 - Würfel/ Würfelbrettbrett
@@ -32,24 +30,29 @@ Strukturierung Website(Kevin)
 
 # Prozess
 
+- Game design theory(Lena)
+
+(Kevin)
 - Miro Brainstorming
 - Engere Wahl, Abstimmung
 - Konkretisierung
 - Regeln definieren
 - Testen der Regeln
 - Prototypes in XD
+
+(Kevin, Shari)
 - Ermitteln der Technologie
 - Aufsetzen Front/ Backend
 - Iterative Entwicklung
 - Begleitende Gamespaltests
 
-# Techstack
+# Techstack (Bruno Johannes)
 
 - Technologien auflisten (Heroku, Python, Vue.js, Nuxt, TailwindCSS)
 - ggf. Plugins
 - Architektur
 
-# Future
+# Future (Chris)
 
 - Technische Verbesserungen
 - Verbesserungen der Regeln/Ablauf
