@@ -1,5 +1,5 @@
 ## Techstack
-What Technology did we use? We used the cloud application platform **Heroku** to deploy our servers. In the backend we used the **Django** framework with **Python** and in the frontend we used the **NUXTJS** framework with **JavaScript** via **Vue**.
+What Technology did we use? We used the cloud application platform **Heroku** to deploy our servers. In the backend we used the **Django** framework with **Python** and in the frontend we used the **NUXTJS** framework with **JavaScript** via **Vue**. For the database, we chose the object-relational database system **PostgreSQL**. This is supported by Django as well as by Heroku.
 
 Heroku
 ![image](uploads/4c45c60e714d721b10090ce94356a91e/image.png)  
