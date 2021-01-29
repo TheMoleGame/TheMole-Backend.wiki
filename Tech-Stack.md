@@ -1,4 +1,6 @@
 ## Techstack
+What Technology did we use ?
+We used Heroku to deploy our servers. Python in the backend and Javascript via Vue with the NUXTJS framework.
 Nuxt, Python, Javascript, Vue, Heroku  
 Heroku
 ![image](uploads/4c45c60e714d721b10090ce94356a91e/image.png)  
@@ -12,10 +14,8 @@ nuxtjs
 ![image](uploads/1f005ac3da215d907fd751e8dee320e1/image.png)
 
 ## Architecture
-![image](uploads/7bb3eb2946799b56de04b67e6774e152/image.png)
+![image](uploads/e040edbfe027494e14c3937b23554be9/image.png)
 
 So we have a backend server and a frontend server. We communicate via websockets.
 When the clients connect to the frontend they basically create their own client.
 The possibility to access the game as a progressive web app is given.
-What Technology did we use ?
-We used Heroku to deploy our servers. Python in the backend and Javascript via Vue with the NUXTJS framework.
