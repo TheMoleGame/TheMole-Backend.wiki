@@ -1,4 +1,4 @@
-![image](uploads/3c6d5ab3c6d4a63472b59d2e13e74eb7/image.png)
+![image](uploads/7bb3eb2946799b56de04b67e6774e152/image.png)
 Coming to Architecture:
 So we have a backend server and a frontend server. We communicate via websockets.
 When the clients connect to the frontend they basically create their own client.
