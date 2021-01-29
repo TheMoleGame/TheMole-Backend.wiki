@@ -1,4 +1,4 @@
-The Goal was to develop an augmented board game which had elements a physical board game couldn't provide. 
+How can you improve a board game into an even better gaming experience with today's digital world? We have developed an augmented board game with certain elements that a physical board game couldn't provide. 
 
 <h3> Game description</h3>
 <p>
