@@ -107,9 +107,7 @@ Whenever Moriarty moves all clients receive a `moriarty_move` event, specifying 
 <moriarty-position> // a single integer, specifying the position of moriarty
 ```
 
-#########################################################
-
-### Subscribing Events
+## Subscribing Events (TODO)
 ```js
 /*
   data: {
@@ -147,7 +145,7 @@ socket.on('secret_move', data => console.log(data));
 socket.on('gameover', data => console.log(data));
 ```
 
-### Emitting Events
+## Emitting Events (TODO)
 ```js
 // You choosed the move_backwards 5 fields event
 socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
