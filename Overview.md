@@ -1,5 +1,5 @@
 The Goal was to develop an augmented board game which had elements a physical board game couldn't provide. 
 
-## Game description
+<h3> Game description</h3>
 <p>
 It turned into a board game with two fractions. One is the mole and Moriarty the other a team with Sherlock Holmes. Sherlock and his team is running away from Moriarty while trying to prove his murders, but they have the mole within them and they don't know who he is. If the team reaches the goal with enough evidence the team wins. If Moriarty reaches them or they don't have enough evidence Moriarty and the mole wins. </p>
