@@ -10,7 +10,7 @@ The other game relevant information is the game history, the display of the alre
 
 [image]
 
-Players take their turn one after the other and have the option to choose among four moves. They can roll the dice, search for a clue, share a clueor verify a clue.
+Players take their turn one after the other and have the option to choose among four moves. They can roll the dice, search for a clue, share a clue or verify a clue.
 
 [image]
 
