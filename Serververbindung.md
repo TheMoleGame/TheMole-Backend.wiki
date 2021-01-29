@@ -137,43 +137,62 @@ socket.emit('player_occasion_choice', {'type': 'move_backwards', 'value': 5});
  */
 ```
 
-### Pantomime
-The player moving to/over a shortcut field receives a 'host_pantomime' event, while all the other players receive a 'guess_pantomime' event. The desktop also receives a 'guess_pantomime' event.
-```js
-# host_pantomime payload
-{
-    'solution_word': 'small_path', # The word to be pantomimed as string
-    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed (maybe ignored)
-    'category': 'escape_route', # The category of the words (maybe ignored)
-}
+## Pantomime
 
-# guess_pantomime payload
+### Host Pantomime
+The player moving to/over a shortcut field receives a `host_pantomime` event, while all the other players receive a `guess_pantomime` event (with `start == false`). The host also receives a `guess_pantomime` event.
+
+**Payload**
+```js
 {
-    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], # All words from which is guessed
-    'category': 'escape_route', # The category of the words (maybe ignored)
+    'solution_word': 'small_path', // The word to be pantomimed as string
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed (maybe ignored)
+    'category': 'escape_route' // The category of the words (maybe ignored)
 }
 ```
 
-If one player thinks he knows the word he can emit a 'pantomime_choice' event with the following data:
+### Guess Pantomime
+When a player moves over/to a shortcut field, all the other players receive a `guess_pantomime` event (with `start == false`). If the hosting player starts the game, all other clients receive another `guess_pantomime` event (with `start == true`).
+
+**Payload**
 ```js
 {
-    'guess': 'grotty_canal', # The word the player guessed
+    'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed
+    'category': 'escape_route', // The category of the words (maybe ignored)
+    'start': false / true // true, if the game starts, false before the hosting player starts the game
 }
 ```
 
-The player can change his guess, but when every player has guessed, the round ends. The round also ends after one minute.
+### Pantomime Start
+After some time the hosting player can start the pantomime game by emitting an `pantomime_start` event. This will lead to an `guess_pantomime` with `start == true` event for all other clients.
 
-When the round ends every player will receive an 'pantomime_result' event with the following data:
+**Payload**
+The payload has to be an empty string and can not be omitted.
+
+### Pantomime Choice
+If one player thinks he knows the word he can emit a `pantomime_choice` event.
+
+**Payload**
 ```js
 {
-    'success': true/false, # whether all players guessed correctly
-    'mistakes': [ # a list of mistakes by the players (empty if success == true)
+    'guess': 'grotty_canal' // The word the player guessed
+}
+```
+
+Additional `pantomime_choice` events will overwrite older events. When every player has guessed, the round ends. The round also ends after one minute.
+
+### Pantomime Result
+When the round ends every player will receive an `pantomime_result` event.
+```js
+{
+    'success': true/false, // whether all players guessed correctly
+    'player_results': [ // a list of results for each player. The hosting player and disconnected players are omitted
         {
-            'player_id': 1, # The id of the player who made the mistake
-            'reason': 'time' / 'choice', # Specifies the mistake made by the player. 'time' means no choice at all was given; 'choice' means he chose the wrong answer
-            'guess': 'grotty_canal', # Only present, if reason is 'choice'. The wrong guess of the player
+            'player_id': <player-id>, // The id of the player
+            'success': true / false, // Whether this player guessed correctly
+            'guess': 'grotty_canal', // The guess of the player. null if no guess is given.
         }
     ],
-    'solution_word': 'small_path', # The solution word
+    'solution_word': 'small_path', // The solution word
 }
 ```
