@@ -15,5 +15,7 @@ Next, the game flow was represented as an activity diagram and then provisionall
 
 Once the game idea was established, the design was conceptualized using the Adobe XD prototyping tool. Since the story is about solving a mysterious murder case, we wanted to reflect the mysteriousness in the design. For this reason, the main color chosen was black. Since red is not only the color of blood, but also a signal color, this color was chosen for special actions. Also, the story is set around the end of the 19th - beginning of the 20th century. Therefore, the images should create a historical atmosphere and continue to emphasize the mysterious. The maps were created by an external designer and should be based on the era.
 
+[image(s)]
+
 
 ![image](uploads/7577f217427116220a0c4878d1df64cd/image.png)
