@@ -5,7 +5,7 @@
 - Game Log
 - Clue configurator
 - Clue share System
-## Technical
+##### Technical
 - Token Login
 - Rejoin capabilities
 - Debug mode
