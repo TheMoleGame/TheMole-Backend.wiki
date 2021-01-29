@@ -1,7 +1,6 @@
 ## Techstack
 What Technology did we use ?
-We used Heroku to deploy our servers. Python in the backend and Javascript via Vue with the NUXTJS framework.
-Nuxt, Python, Javascript, Vue, Heroku  
+We used Heroku to deploy our servers. In the backend we used the Django framework with Python and in the frontend we used the NUXTJS framework with JavaScript via Vue. 
 Heroku
 ![image](uploads/4c45c60e714d721b10090ce94356a91e/image.png)  
 python
