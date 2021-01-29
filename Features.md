@@ -2,6 +2,10 @@ The concept of "The Mole" is to host the (board) game on a computer or laptop by
 
 [image]
 
+At the start of the game, players are randomly assigned different evidence. There are five categories, each containing three evidences. The investigator team must try to verify at least four of the five categories. The "Mole" can hinder the investigator team by verifying evidence himself and making it disappear for the investigator team. The game is about finding evidence, sharing it with other players, verifying the categories and reaching the goal of the board game without being caught by Professor Moriarty.
+
+[image]
+
 As soon as the game is started, a map appears on the host view, as well as other information relevant to the game. There are four maps in total, which are connected to each other via a path. Depending on which field the investigator team is on, the corresponding map is displayed.
 
 [image(s)]
