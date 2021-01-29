@@ -12,6 +12,10 @@ During the game, the host view displays the map and other information relevant t
 
 [image(s)]
 
+On the board game map there are three types of fields "normal field", "occasion field" and "minigame field". In an "occasion field", the player must choose one from two occasions. There are five occasions in total, three of which are positive and two negative. The "minigame field" is always located at a shortcut. In the investigator team a minigame is played (so far pantomime) and if the word is guessed correctly by the whole team, the team is allowed to take the shortcut. In a "normal field" nothing happens.
+
+[image(s)]
+
 The other game relevant information is the game history, the display of the already validated evidence and the display of the goal of the game.
 
 [image]
@@ -19,8 +23,6 @@ The other game relevant information is the game history, the display of the alre
 
 
 - Adaptive music 
-- Minigame?
-- Occasions
 ##### Technical
 - Rejoin capabilities
 - Debug mode
