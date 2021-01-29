@@ -21,8 +21,6 @@ The other game relevant information is the game history, the display of the alre
 - Adaptive music 
 - Minigame?
 - Occasions
-- Clue configurator
-- Clue share System
 ##### Technical
 - Rejoin capabilities
 - Debug mode
