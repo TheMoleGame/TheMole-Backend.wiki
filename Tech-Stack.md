@@ -1,5 +1,5 @@
 ## Techstack
-What Technology did we use? We used the cloud application platform Heroku to deploy our servers. In the backend we used the Django framework with Python and in the frontend we used the NUXTJS framework with JavaScript via Vue.
+What Technology did we use? We used the cloud application platform **Heroku** to deploy our servers. In the backend we used the **Django** framework with **Python** and in the frontend we used the **NUXTJS** framework with **JavaScript** via **Vue**.
 
 Heroku
 ![image](uploads/4c45c60e714d721b10090ce94356a91e/image.png)  
@@ -15,5 +15,5 @@ nuxtjs
 ## Architecture
 ![image](uploads/e040edbfe027494e14c3937b23554be9/image.png)
 
-In total we have two servers: one in the backend and one in the frontend. The communication is done via websockets using SocketIO, which is a JavaScript library for real-time web applications that enables bidirectional real-time communication between web clients and servers. When the clients connect to the frontend they basically create their own client.
-Furthermore, we provide access to the game as a progressive web app.
+In total we have two servers: one in the backend and one in the frontend. The communication is done via websockets using **SocketIO**, which is a JavaScript library for real-time web applications that enables bidirectional real-time communication between web clients and servers. When the clients connect to the frontend they basically create their own client.
+Furthermore, we provide access to the game as a **progressive web app**.
