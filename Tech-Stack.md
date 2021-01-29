@@ -15,5 +15,5 @@ nuxtjs
 ## Architecture
 ![image](uploads/e040edbfe027494e14c3937b23554be9/image.png)
 
-In total we have two servers: One in the backend and one in the frontend. Communication is done via websockets using Socket.IO. Socket.IO is a JavaScript library for real-time web applications that enables bidirectional real-time communication between web clients and servers. When the clients connect to the frontend they basically create their own client.
+In total we have two servers: one in the backend and one in the frontend. Communication is done via websockets using Socket.IO. Socket.IO is a JavaScript library for real-time web applications that enables bidirectional real-time communication between web clients and servers. When the clients connect to the frontend they basically create their own client.
 Furthermore, we provide access to the game as a progressive web app.
