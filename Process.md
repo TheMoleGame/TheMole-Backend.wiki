@@ -24,5 +24,10 @@ After the gameplay was determined, the other screens were designed and discussed
 
 <h2>Game development</h2>
 
+- Gesplitted
+- Backend Test Website für Frontend Serververbindung
+- Frontend: Aufgaben aufgeteilt: Screens bauen + Funktionen hinzufügen
+- Funktionen iterativ implementiert; Bei neuem Feature Team Reunion; Frontend Funktion hinzugefügt und im Team wieder gespielt und getestet und neue Fehler aufgeschrieben und gefixed
+
 
 ![image](uploads/7577f217427116220a0c4878d1df64cd/image.png)
