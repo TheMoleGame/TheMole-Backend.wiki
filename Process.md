@@ -22,4 +22,7 @@ After the gameplay was determined, the other screens were designed and discussed
 [images]
 
 
+<h2>Game development</h2>
+
+
 ![image](uploads/7577f217427116220a0c4878d1df64cd/image.png)
