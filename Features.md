@@ -2,7 +2,7 @@ The concept of "The Mole" is to host the (board) game on a computer or laptop by
 
 [image]
 
-At the start of the game, players are randomly assigned different clues. There are five categories, each containing three clues. The investigator team must try to verify at least four of the five categories. The "Mole" can hinder the investigator team by verifying evidence himself and making it disappear for the investigator team. The game is about finding clues, sharing it with other players, verifying the categories and reaching the goal of the board game without being caught by Professor Moriarty.
+At the start of the game, players are randomly assigned different clues. There are five categories, each containing three clues. The investigator team must try to verify at least four of the five categories. The "Mole" can hinder the investigator team by verifying evidence himself and making it disappear for the investigator team. The game is about finding clues, sharing it with other players, verifying the categories and reaching the goal of the board game without being caught by Professor Moriarty. Communication is everything to reach the goal together. However, the team of investigators must be careful who they can trust.
 
 Players take their turn one after the other and have the option to choose among four moves. They can roll the dice, search for a clue, share a clue or verify a clue.
 
