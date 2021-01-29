@@ -1,3 +1,5 @@
+The concept of "The Mole" is to host the (board) game on a computer or laptop by allowing players to enter with their smartphones.
+
 - Adaptive music 
 - Own Map design
 - Minigame?
