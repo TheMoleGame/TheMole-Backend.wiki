@@ -5,7 +5,7 @@ How can you make a board game an even better gaming experience with today's digi
 It turned into a board game with two fractions. One is the mole and Moriarty the other a team with Sherlock Holmes. Sherlock and his team is running away from Moriarty while trying to prove his murders, but they have the mole within them and they don't know who he is. If the team reaches the goal with enough evidence the team wins. If Moriarty reaches them or they don't have enough evidence Moriarty and the mole wins. 
 
 Alternative:
-In the game "The Mole" there are two teams. One team consists of an investigative team of Sherlock Holmes and the other team consists of the criminal team Professor Moriarty and a traitor from the investigative team called "Mole".</p>
+In the game "The Mole" there are two teams, an investigative team of Sherlock Holmes and a criminal team consisting of Professor Moriarty and a traitor called "Mole". Sherlock and his team is running away from Moriarty while trying to prove his murders, but they have the mole within them and they don't know who he is.</p>
 
 <h3>The Team</h3>
 <p>
