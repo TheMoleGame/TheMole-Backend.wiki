@@ -1,4 +1,4 @@
-How can you improve a board game into an even better gaming experience with today's digital world? We have developed an augmented board game with certain elements that a physical board game couldn't provide. 
+How can you make a board game an even better gaming experience with today's digital world? We have gone beyond the limits of the physical board game.
 
 <h3> Game description</h3>
 <p>
