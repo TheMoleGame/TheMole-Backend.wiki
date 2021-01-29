@@ -6,7 +6,7 @@ At the start of the game, players are randomly assigned different clues. There a
 
 Players take their turn one after the other and have the option to choose among four moves. They can roll the dice, search for a clue, share a clue or verify a clue.
 
-[image]
+[images]
 
 During the game, the host view displays the map and other information relevant to the game. There are four maps in total, which are connected to each other via a path. Depending on which field the investigator team is on, the corresponding map is displayed.
 
