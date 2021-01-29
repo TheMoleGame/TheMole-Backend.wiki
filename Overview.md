@@ -18,6 +18,10 @@ The goal of the game is to get to Scotland Yard before the murderer does. Also, 
 - 1x manual
 - 8x dice board
 - 8x dice
+
+**Requirements**
+
+A computer, laptop or SmartTV with a browser is required. Also, each player needs a smartphone.
 </p>
 
 <h3>Game description</h3>
