@@ -8,7 +8,7 @@ Players take their turn one after the other and have the option to choose among 
 
 [image]
 
-As soon as the game is started, a map appears on the host view, as well as other information relevant to the game. There are four maps in total, which are connected to each other via a path. Depending on which field the investigator team is on, the corresponding map is displayed.
+During the game, the host view displays the map and other information relevant to the game. There are four maps in total, which are connected to each other via a path. Depending on which field the investigator team is on, the corresponding map is displayed.
 
 [image(s)]
 
