@@ -1,5 +1,10 @@
 How can you make a board game an even better gaming experience with today's digital world? We've gone beyond the limits of the physical board game. We bring you the ultimate in augmented board game fun with ideas from Among Us, Clue, and Safehouse. (250 Zeichen)
 
+<h3>History</h3>
+<p>
+A killer is targeting Scotland Yard. One detective after another is found dead. The players themselves are therefore also in danger and must find out who is behind it before it gets them too. They can't win without colluding with each other, but beware! Among them is a mole, a traitor who is in cahoots with the killer.
+</p>
+
 <h3>Game description</h3>
 <p>
 It turned into a board game with two fractions. One is the mole and Moriarty the other a team with Sherlock Holmes. Sherlock and his team is running away from Moriarty while trying to prove his murders, but they have the mole within them and they don't know who he is. If the team reaches the goal with enough evidence the team wins. If Moriarty reaches them or they don't have enough evidence Moriarty and the mole wins. 
