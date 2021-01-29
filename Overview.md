@@ -10,20 +10,6 @@ A killer is targeting Scotland Yard. One detective after another is found dead. 
 The goal of the game is to get to Scotland Yard before the murderer does. Also, you must have at least 3 proofs by then to finally arrest the murderer.
 </p>
 
-<h3>Game equipment/ What is needed</h3>
-<p>
-
-**Your game kit includes:**
-
-- 1x manual
-- 8x dice board
-- 8x dice
-
-**Requirements**
-
-A computer, laptop or SmartTV with a browser is required. Also, each player needs a smartphone.
-</p>
-
 <h3>Game description</h3>
 <p>
 It turned into a board game with two fractions. One is the mole and Moriarty the other a team with Sherlock Holmes. Sherlock and his team is running away from Moriarty while trying to prove his murders, but they have the mole within them and they don't know who he is. If the team reaches the goal with enough evidence the team wins. If Moriarty reaches them or they don't have enough evidence Moriarty and the mole wins. 
