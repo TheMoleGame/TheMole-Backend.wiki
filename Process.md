@@ -8,6 +8,11 @@ The first thing we did was to collect all the games that we know and that we cou
 
 Next, the game flow was represented as an activity diagram and then provisionally tested in Miro.
 
-[images] 
+[images]
+
+
+<h2>Game design</h2>
+
+
 
 ![image](uploads/7577f217427116220a0c4878d1df64cd/image.png)
