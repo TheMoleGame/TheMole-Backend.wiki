@@ -1,4 +1,4 @@
-How can you make a board game an even better gaming experience with today's digital world? We have gone beyond the limits of the physical board game. We combine ideas like "Among Us", "Cluedo" and "Safehouse" into a single augmented board game. 
+How can you make a board game an even better gaming experience with today's digital world? We've gone beyond the limits of the physical board game. We bring you the ultimate in augmented board game fun with ideas from Among Us, Cluedo, and Safehouse. (250 Zeichen)
 
 <h3> Game description</h3>
 <p>
