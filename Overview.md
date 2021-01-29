@@ -12,6 +12,10 @@ In the game "The Mole" there are two teams, an investigative team of Scotland Ya
 Our team consists of seven people. The concept of the game idea was worked out and defined in the team. The design of the game was created by Kevin, Lena and Shari. Chris, Keoma, Kevin and Lena are responsible for the front end and Bruno, Johannes and Shari for the back end.</p>
 
 
-Anmerkung (Kevin):
+
+
+
+
+**Anmerkung (Kevin):**
 - Das der Mörder Moriaty ist, ist doch geheim und kommt doch erst am Ende raus, oder nicht? (siehe Bedienungsanleitung)
 - Das Team ist ein Scotland Yard Team und bekommt von Sherlock nur den Auftrag.
