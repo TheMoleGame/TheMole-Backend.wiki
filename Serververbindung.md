@@ -33,6 +33,21 @@ When a client wants to join a game in lobby state, he can emit a `join_game` eve
 }
 ```
 
+**Return Value**
+```js
+{
+    'success': true or false, // Whether this login succeeded
+    'reason': <reason>, // The reason for failure (null for success)
+}
+```
+
+The <reason> is one of `['invalid_message', 'empty_name', 'game_not_found', 'game_full', 'name_not_found']
+- invalid\_message: This reason means there is an implementation error regarding the payload
+- empty\_name: You have to pick a non empty name to join
+- game\_not\_found: There is no game with the given token
+- game\_full: The game already has 8 players
+- name\_not\_found: There was a running game with the given token (so assuming rejoin), but no disconnected player with the given name exists
+
 ### Player Infos
 This event is emitted by the server, when a new player connects to a game in lobby state or when a player of this game disconnects.
 
