@@ -13,7 +13,7 @@ nuxtjs
 ![image](uploads/1f005ac3da215d907fd751e8dee320e1/image.png)
 
 ## Architecture
-![image](uploads/e626979c1c89ddd703cb85c11b2330f6/image.png)
+![image](uploads/c95839aa8208076a4defff53e3775927/image.png)
 
 In total we have two servers: one in the backend and one in the frontend. The communication is done via websockets using **SocketIO**, which is a JavaScript library for real-time web applications that enables bidirectional real-time communication between web clients and servers. When the clients connect to the frontend they basically create their own client.
 Furthermore, we provide access to the game as a **progressive web app**.
