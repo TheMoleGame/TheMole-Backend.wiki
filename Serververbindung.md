@@ -41,7 +41,7 @@ When a client wants to join a game in lobby state, he can emit a `join_game` eve
 }
 ```
 
-The <reason> is one of `['invalid_message', 'empty_name', 'game_not_found', 'game_full', 'name_not_found', 'name_duplication']
+The `reason` is one of `['invalid_message', 'empty_name', 'game_not_found', 'game_full', 'name_not_found', 'name_duplication']
 - invalid\_message: This reason means there is an implementation error regarding the payload
 - empty\_name: You have to pick a non empty name to join
 - game\_not\_found: There is no game with the given token
