@@ -4,7 +4,7 @@ Index 0 - 22 -> already exists
 ## Map 2
 | Index | Content |
 | ------ | ------ |
-| 23 | Walkable|
+| 23 | Walkable |
 | 24 | Occasion |
 | 25 | Walkable |
 | 26 | Walkable |
@@ -25,3 +25,8 @@ Index 0 - 22 -> already exists
 | 41 | Occasion |
 | 42 | Walkable |
 
+## Map 3
+| Index | Content |
+| ------ | ------ |
+| 43 | Walkable |
+| 66 | Occasion |
