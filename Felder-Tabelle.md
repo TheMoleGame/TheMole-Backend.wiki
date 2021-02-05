@@ -51,3 +51,30 @@ Index 0 - 22 -> already exists
 | 63 | Walkable |
 | 64 | Walkable |
 | 65 | Occasion |
+
+## Map 4
+| Index | Content |
+| ------ | ------ |
+| 66 | Occasion |
+| 67 | Occasion |
+| 68 | Occasion |
+| 69 | Walkable |
+| 70 | Walkable |
+| 71 | Walkable |
+| 72 | Walkable |
+| 73 | Occasion |
+| 74 | Walkable|
+| 75 | Walkable |
+| 76 | Walkable |
+| 77 | Shortcut (to 83) |
+| 78 | Occasion |
+| 79 | Walkable |
+| 80 | Walkable |
+| 81 | Walkable |
+| 82 | Occasion |
+| 83 | Walkable |
+| 84 | Walkable |
+| 85 | Occasion |
+| 86 | Occasion |
+| 87 | Occasion |
+| 88 | End |
