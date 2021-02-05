@@ -29,4 +29,25 @@ Index 0 - 22 -> already exists
 | Index | Content |
 | ------ | ------ |
 | 43 | Walkable |
-| 66 | Occasion |
+| 44 | Walkable |
+| 45 | Occasion |
+| 46 | Walkable |
+| 47 | Walkable |
+| 48 | Walkable |
+| 49 | Walkable |
+| 50 | Walkable |
+| 51 | Shortcut (to 56)|
+| 52 | Occasion |
+| 53 | Occasion |
+| 54 | Walkable |
+| 55 | Walkable |
+| 56 | Walkable |
+| 57 | Occasion |
+| 58 | Walkable |
+| 59 | Walkable |
+| 60 | Walkable |
+| 61 | Occasion |
+| 62 | Walkable |
+| 63 | Walkable |
+| 64 | Walkable |
+| 65 | Occasion |
