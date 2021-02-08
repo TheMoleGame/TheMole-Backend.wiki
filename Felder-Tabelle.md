@@ -36,45 +36,46 @@ Index 0 - 22 -> already exists
 | 48 | Walkable |
 | 49 | Walkable |
 | 50 | Walkable |
-| 51 | Shortcut (to 56)|
-| 52 | Occasion |
+| 51 | Walkable |
+| 52 | Shortcut (to 56)|
 | 53 | Occasion |
-| 54 | Walkable |
+| 54 | Occasion |
 | 55 | Walkable |
 | 56 | Walkable |
-| 57 | Occasion |
-| 58 | Walkable |
+| 57 | Walkable |
+| 58 | Occasion |
 | 59 | Walkable |
 | 60 | Walkable |
-| 61 | Occasion |
-| 62 | Walkable |
+| 61 | Walkable |
+| 62 | Occasion |
 | 63 | Walkable |
 | 64 | Walkable |
-| 65 | Occasion |
+| 65 | Walkable |
+| 66 | Occasion |
 
 ## Map 4
 | Index | Content |
 | ------ | ------ |
-| 66 | Occasion |
 | 67 | Occasion |
 | 68 | Occasion |
-| 69 | Walkable |
+| 69 | Occasion |
 | 70 | Walkable |
 | 71 | Walkable |
 | 72 | Walkable |
-| 73 | Occasion |
-| 74 | Walkable|
-| 75 | Walkable |
+| 73 | Walkable |
+| 74 | Occasion |
+| 75 | Walkable|
 | 76 | Walkable |
-| 77 | Shortcut (to 83) |
-| 78 | Occasion |
-| 79 | Walkable |
+| 77 | Walkable |
+| 78 | Shortcut (to 83) |
+| 79 | Occasion |
 | 80 | Walkable |
 | 81 | Walkable |
-| 82 | Occasion |
-| 83 | Walkable |
+| 82 | Walkable |
+| 83 | Occasion |
 | 84 | Walkable |
-| 85 | Occasion |
+| 85 | Walkable |
 | 86 | Occasion |
 | 87 | Occasion |
-| 88 | End |
+| 88 | Occasion |
+| 89 | End |
