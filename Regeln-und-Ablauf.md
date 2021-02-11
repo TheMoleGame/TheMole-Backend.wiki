@@ -1,7 +1,8 @@
 # Spielregeln
 
-- Ihr seid abwechselnd dran. Wenn Du dran bist, ist dein Name weiß markiert.
 - Ihr agiert als Team
+- Eine:r von Euch ist der Mole
+- Ihr seid abwechselnd dran. Wenn Du dran bist, ist dein Name weiß markiert.
 - Der Mörder verfolgt Euch und darf Euch nicht einholen.
 - Es gibt vier Kartenabschnitte. Jeder Abschnitt hat verschiedene Felder.
 - Graue Felder lösen Ereignisse auf eurem Smartphone aus.
@@ -9,13 +10,11 @@
 - Es gibt fünf Beweise. Vier davon MÜSST Ihr verifizieren.
 - Beweise könnt Ihr verifizieren, wenn Ihr die drei richtigen Hinweise einer Beweiskategorie gefunden habt.
 - Hinweise bekommt Ihr durch andere Spieler:innen, Ereignisfelder oder indem Ihr in eurem Zug Hinweise erfolgreich sucht.  
-- Eine/r von Euch ist der Mole
 - Wenn der Mole die Hinweise einer Beweiskategorie vor dem Rest des Teams zerstört, ist dieser Beweis nicht mehr gültig und das Team muss einen anderen Beweis verifizieren.
-- Wenn Du nicht an der Reihe bist, könnt Ihr eure Hinweise und Rolle einsehen.
-- Bist Du an der Reihe, kannst Du aus vier unterschiedlichen Aktionen wählen. (Würfeln, Hinweis suchen, Hinweis teilen, Beweis verifizieren(Asservatenkammer))  
+- Wenn Du nicht an der Reihe bist, kannst Du deine Hinweise und Rolle einsehen.
+- Bist Du an der Reihe, kannst Du aus vier unterschiedlichen Aktionen wählen. (Würfeln, Hinweis suchen, Hinweis teilen, Beweis verifizieren in der Asservatenkammer)  
 - Besondere Aktionen und Events werden Euch direkt angezeigt (Minispiele, eingehende Nachrichten, etc.)
-
-Silence Game: Während des Minispiels, darf nicht mehr geredet werden.
+- Während des Minispiels "Silence Game" darf nicht mehr geredet werden. Wenn alle beteiligten richtig getippt haben, gewinnt Ihr das Minispiel und könnt die Abkürzung nehmen. 
 
 
 # Wer gewinnt das Spiel?
