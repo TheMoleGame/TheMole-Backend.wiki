@@ -2,20 +2,20 @@
 
 ## Aktive Seiten:
 
-**[Konzeption](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Game-Concept)**
+**[Konzeption](https://github.com/TheMoleGame/TheMole-Backend/wiki/Konzeption)**
 
-**[Prozess](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Prozess)**
+**[Prozess](https://github.com/TheMoleGame/TheMole-Backend/wiki/Prozess)**
 
-**[Serververbindung](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Serververbindung)**
+**[Serververbindung](https://github.com/TheMoleGame/TheMole-Backend/wiki/Serververbindung)**
 
-**[Technisches Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Technisches-Konzept)**
+**[Technisches Konzept](https://github.com/TheMoleGame/TheMole-Backend/wiki/Technisches-Konzept)**
 
-**[Video](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
+**[Video](https://github.com/TheMoleGame/TheMole-Backend/wiki/Video-Konzept)**
 
-**[Links](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/links)**
+**[Links](https://github.com/TheMoleGame/TheMole-Backend/wiki/links)**
 
-**[Showtime](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Showtime)**
+**[Showtime](https://github.com/TheMoleGame/TheMole-Backend/wiki/Showtime)**
 
-**[Felder Tabelle](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Felder-Tabelle)**
+**[Felder Tabelle](https://github.com/TheMoleGame/TheMole-Backend/wiki/Felder-Tabelle)**
 
-**[Video Konzept](https://gitlab.rz.htw-berlin.de/s0565666/augmented-boardgame/-/wikis/Video-Konzept)**
+**[Video Konzept](https://github.com/TheMoleGame/TheMole-Backend/wiki/Video-Konzept)**
