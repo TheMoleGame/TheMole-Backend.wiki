@@ -8,7 +8,7 @@ XSS-Angriffe können von jeder nicht vertrauenswürdigen Datenquelle ausgehen, z
 
 Wenn var auf `class1 onmouseover=javascript:func()` gesetzt ist, kann dies zu einer unzulässigen JavaScript-Ausführung führen. Das Zitieren des Attributwertes würde diesen Fall beheben[1].
 
-Außerdem muss man besonders vorsichtig sein, wenn `is_safe`, `safe` und `mark_safe` mit benutzerdefinierten Template-Tags verwendet wird und wenn autoescape ausgeschaltet ist[1].
+Außerdem muss man besonders vorsichtig sein, wenn `is_safe`, `safe` und `mark_safe` mit benutzerdefinierten Template-Tags verwendet werden und wenn autoescape ausgeschaltet ist[1].
 
 Wenn etwas anderes als HTML ausgegeben werden soll, müssen die Zeichen und Wörter escaped werden[1].
 
