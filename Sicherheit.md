@@ -1,3 +1,14 @@
+# Verwendung von Umgebungsvariablen zur Verwaltung von Einstellungen auf verschiedenen Servern
+
+Die Verwendung von Umgebungsvariablen ist eine weit verbreitete Methode, um die Konfiguration einer App abhängig von ihrer Umgebung zu setzen.
+
+Da sich Konfigurationen wahrscheinlich zwischen verschiedenen Einsatzumgebungen ändern, ist dies eine sehr interessante Möglichkeit, die Konfiguration zu ändern, ohne im Quellcode der App graben zu müssen, sowie Geheimnisse außerhalb der Anwendungsdateien und des Quellcode-Repositorys zu bewahren.
+
+In Django befinden sich die wichtigsten Einstellungen als settings.py im Ordner Ihres Projekts. Da es sich um eine einfache Python-Datei handelt, können Sie das os-Modul von Python aus der Standardbibliothek verwenden, um auf die Umgebung zuzugreifen (und sogar entsprechende Voreinstellungen vorzunehmen).
+
+### Quelle: <https://stackoverflow.com/questions/42077532/django-security-and-settings>
+
+
 # Schutz vor SQL-Injection
 
 SQL-Injection ist eine Angriffsart, bei der ein böswilliger Benutzer in der Lage ist, beliebigen SQL-Code auf einer Datenbank auszuführen. Die Querysets von Django sind vor SQL-Injection geschützt, da ihre Abfragen mithilfe von Query-Parametrisierung konstruiert werden. Der SQL-Code einer Abfrage wird getrennt von den Parametern der Abfrage definiert. Da Parameter vom Benutzer bereitgestellt werden können und daher unsicher sind, werden sie vom zugrunde liegenden Datenbanktreiber escaped.
