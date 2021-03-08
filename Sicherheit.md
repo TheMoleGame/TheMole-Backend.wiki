@@ -33,4 +33,13 @@ XSS-Angriffe können von jeder nicht vertrauenswürdigen Datenquelle ausgehen, z
 - Möglichst kein HTML in der Datenbank speichern, insbesondere nicht, wenn dieses HTML abgerufen und angezeigt wird
 
 
+
+# Schutz vor Clickjacking
+
+Clickjacking ist eine Angriffsart, bei der eine bösartige Website eine andere Website in einen Rahmen einbettet. Django enthält einen [Clickjacking-Schutz](https://docs.djangoproject.com/en/3.1/ref/clickjacking/#clickjacking-prevention) in Form der [X-Frame-Options-Middleware](https://docs.djangoproject.com/en/3.1/ref/middleware/#django.middleware.clickjacking.XFrameOptionsMiddleware), die in einem unterstützenden Browser verhindern kann, dass eine Site innerhalb eines Frames gerendert wird. 
+
+Es ist allerdings möglich, den Schutz pro Ansicht zu deaktivieren oder den genauen Header-Wert zu konfigurieren, der gesendet wird. Die Middleware wird dringend für jede Site empfohlen, deren Seiten nicht von Drittanbietern in einen Frame eingebettet werden müssen oder die dies nur für einen kleinen Teil der Site zulassen muss.
+
+
+
 ### Quelle: <https://docs.djangoproject.com/en/3.1/topics/security/>
