@@ -1,10 +1,19 @@
+# Schutz vor SQL-Injection
+
+SQL-Injection ist eine Angriffsart, bei der ein böswilliger Benutzer in der Lage ist, beliebigen SQL-Code auf einer Datenbank auszuführen. Die Querysets von Django sind vor SQL-Injection geschützt, da ihre Abfragen mithilfe von Query-Parametrisierung konstruiert werden. Der SQL-Code einer Abfrage wird getrennt von den Parametern der Abfrage definiert. Da Parameter vom Benutzer bereitgestellt werden können und daher unsicher sind, werden sie vom zugrunde liegenden Datenbanktreiber escaped.
+
+Django gibt Entwicklern auch die Möglichkeit, rohe Abfragen zu schreiben oder benutzerdefiniertes SQL auszuführen. Diese Fähigkeiten sollten sparsam eingesetzt werden und es sollte immer darauf geachtet werden, alle Parameter, die der Benutzer kontrollieren kann, richtig zu escapen. Darüber hinaus ist bei der Verwendung von [`extra()`](https://docs.djangoproject.com/en/3.1/ref/models/querysets/#django.db.models.query.QuerySet.extra) und [`RawSQL`](https://docs.djangoproject.com/en/3.1/ref/models/expressions/#django.db.models.expressions.RawSQL) Vorsicht geboten.
+
+
+
 # Schutz vor Cross Site Request Forgery (CSRF)
 
-CSRF-Angriffe ermöglichen es einem böswilligen Benutzer, Aktionen mit den Anmeldeinformationen eines anderen Benutzers ohne dessen Wissen oder Zustimmung auszuführen. Django verfügt über einen eingebauten Schutz gegen die meisten Arten von CSRF-Angriffen, vorausgesetzt, dieser wurde vom Entwickler aktiviert und gegebenenfalls verwendet. Allerdings gibt es, wie bei jeder Schutztechnik, Einschränkungen. 
+CSRF-Angriffe ermöglichen es einem böswilligen Benutzer, Aktionen mit den Anmeldeinformationen eines anderen Benutzers ohne dessen Wissen oder Zustimmung auszuführen. Django verfügt über einen eingebauten Schutz gegen die meisten Arten von CSRF-Angriffen, vorausgesetzt, dieser wurde vom Entwickler [aktiviert und gegebenenfalls verwendet](https://docs.djangoproject.com/en/3.1/ref/csrf/#using-csrf). Allerdings gibt es, wie bei jeder Schutztechnik, [Einschränkungen](https://docs.djangoproject.com/en/3.1/ref/csrf/#csrf-limitations). 
 
 - Das CSRF-Modul kann global oder für bestimmte Ansichten deaktiviert werden<br/>➜**Lösung: Nicht deaktivieren, wenn man keine Ahnung von Sicherheit hat**
-- Einschränkungen bei Subdomains der eigenen Website, die außerhalb der eigenen Kontrolle liegen<br/>➜**Lösung: Sicherstellen, dass Verbindungen HTTPS verwenden (unsichere Verbindungsanfragen weiterleiten und HSTS für unterstützte Browser verwenden)**
+- Einschränkungen bei Subdomains der eigenen Website, die außerhalb der eigenen Kontrolle liegen<br/>➜**Lösung: Sicherstellen, dass Verbindungen [HTTPS](https://docs.djangoproject.com/en/3.1/topics/security/#security-recommendation-ssl) verwenden (unsichere Verbindungsanfragen weiterleiten und HSTS für unterstützte Browser verwenden)**
 - Vorsichtig mit der Markierung von Ansichten mit dem Dekorator `csrf_exempt`, es sei denn, es ist absolut notwendig
+
 
 
 # Schutz vor Cross-Site-Scripting (XSS)
