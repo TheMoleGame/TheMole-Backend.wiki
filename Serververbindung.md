@@ -196,13 +196,15 @@ The player moving to/over a shortcut field receives a `host_pantomime` event, wh
 
 ### Guess Pantomime
 When a player moves over/to a shortcut field, all the other players receive a `guess_pantomime` event (with `start == false`). If the hosting player starts the game, all other clients receive another `guess_pantomime` event (with `start == true`).
+One player might be ignored. This player will receive the field `ignored == true`. If `start == false` `ignored` will always be `false`.
 
 **Payload**
 ```js
 {
     'words': ['grotty_canal', 'bright_way', 'cold_street', 'small_path'], // All words from which is guessed
     'category': 'escape_route', // The category of the words (maybe ignored)
-    'start': false / true // true, if the game starts, false before the hosting player starts the game
+    'start': false / true, // true, if the game starts, false before the hosting player starts the game
+    'ignored': false / true, // whether your choice will be ignored or not
 }
 ```
 
@@ -210,7 +212,12 @@ When a player moves over/to a shortcut field, all the other players receive a `g
 After some time the hosting player can start the pantomime game by emitting an `pantomime_start` event. This will lead to an `guess_pantomime` with `start == true` event for all other clients.
 
 **Payload**
-The payload has to be an empty string and can not be omitted.
+The hosting player can choose one player, that is ignored during voting. You can set `ignored_player` to `null`, `-1` or omit completely to include all players.
+```js
+{
+    'ignored_player': 0 // The player id that will be ignored (optional) 
+}
+```
 
 ### Pantomime Choice
 If one player thinks he knows the word he can emit a `pantomime_choice` event.
