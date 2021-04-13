@@ -235,12 +235,13 @@ Additional `pantomime_choice` events will overwrite older events. When every pla
 When the round ends every player will receive an `pantomime_result` event.
 ```js
 {
-    'success': true/false, // whether all players guessed correctly
+    'success': true / false, // whether all players guessed correctly
     'player_results': [ // a list of results for each player. The hosting player and disconnected players are omitted
         {
             'player_id': <player-id>, // The id of the player
             'success': true / false, // Whether this player guessed correctly
             'guess': 'grotty_canal', // The guess of the player. null if no guess is given.
+            'ignored': true / false, // whether this player was ignored (ignored == true implies success == true and guess == null)
         }
     ],
     'solution_word': 'small_path', // The solution word
